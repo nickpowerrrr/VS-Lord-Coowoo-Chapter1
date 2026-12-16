@@ -3,8 +3,8 @@
 		{
 			"loop": false,
 			"offsets": [
-				-1,
-				21
+				-3,
+				2
 			],
 			"anim": "danceRight",
 			"fps": 20,
@@ -24,10 +24,10 @@
 		}
 	],
 	"no_antialiasing": false,
-	"image": "characters/gf-casino",
+	"image": "characters/gf new",
 	"position": [
-		110,
-		-300
+		240,
+		40
 	],
 	"healthicon": "gf",
 	"flip_x": false,
@@ -37,9 +37,9 @@
 		77
 	],
 	"camera_position": [
-		40,
-		100
+		-270,
+		-30
 	],
 	"sing_duration": 4,
-	"scale": 0.6
+	"scale": 1.3
 }
