@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="FrontClouds.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="FrontClouds0000" x="2" y="2" width="3824" height="1140" frameX="-1" frameY="-2" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0001" x="2" y="1144" width="3824" height="1140" frameX="-5" frameY="-7" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0002" x="2" y="1144" width="3824" height="1140" frameX="-8" frameY="-11" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0003" x="2" y="1144" width="3824" height="1140" frameX="-10" frameY="-15" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0004" x="2" y="1144" width="3824" height="1140" frameX="-12" frameY="-18" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0005" x="2" y="1144" width="3824" height="1140" frameX="-14" frameY="-20" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0006" x="2" y="1144" width="3824" height="1140" frameX="-14" frameY="-21" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0007" x="2" y="1144" width="3824" height="1140" frameX="-14" frameY="-22" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0008" x="2" y="1144" width="3824" height="1140" frameX="-15" frameY="-22" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0009" x="2" y="1144" width="3824" height="1140" frameX="-15" frameY="-22" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0010" x="2" y="1144" width="3824" height="1140" frameX="-15" frameY="-22" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0011" x="2" y="1144" width="3824" height="1140" frameX="-15" frameY="-22" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0012" x="2" y="1144" width="3824" height="1140" frameX="-14" frameY="-22" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0013" x="2" y="1144" width="3824" height="1140" frameX="-14" frameY="-21" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0014" x="2" y="1144" width="3824" height="1140" frameX="-14" frameY="-21" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0015" x="2" y="1144" width="3824" height="1140" frameX="-14" frameY="-21" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0016" x="2" y="1144" width="3824" height="1140" frameX="-14" frameY="-21" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0017" x="2" y="1144" width="3824" height="1140" frameX="-11" frameY="-17" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0018" x="2" y="1144" width="3824" height="1140" frameX="-9" frameY="-13" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0019" x="2" y="1144" width="3824" height="1140" frameX="-7" frameY="-10" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0020" x="2" y="1144" width="3824" height="1140" frameX="-5" frameY="-7" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0021" x="2" y="1144" width="3824" height="1140" frameX="-3" frameY="-5" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0022" x="2" y="1144" width="3824" height="1140" frameX="-2" frameY="-3" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0023" x="2" y="2" width="3824" height="1140" frameX="-1" frameY="-2" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0024" x="2" y="2" width="3824" height="1140" frameX="-1" frameY="-1" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0025" x="2" y="2" width="3824" height="1140" frameX="0" frameY="0" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0026" x="2" y="2" width="3824" height="1140" frameX="0" frameY="0" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0027" x="2" y="2" width="3824" height="1140" frameX="0" frameY="0" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0028" x="2" y="2" width="3824" height="1140" frameX="0" frameY="0" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0029" x="2" y="2" width="3824" height="1140" frameX="0" frameY="0" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0030" x="2" y="2" width="3824" height="1140" frameX="0" frameY="0" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0031" x="2" y="2" width="3824" height="1140" frameX="-1" frameY="-1" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0032" x="2" y="2" width="3824" height="1140" frameX="-1" frameY="-1" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0033" x="2" y="2" width="3824" height="1140" frameX="-1" frameY="-1" frameWidth="3840" frameHeight="1164"/>
+	<SubTexture name="FrontClouds0034" x="2" y="2" width="3824" height="1140" frameX="-1" frameY="-2" frameWidth="3840" frameHeight="1164"/>
+</TextureAtlas>

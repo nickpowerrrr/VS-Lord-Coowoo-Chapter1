@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="YIPPEE.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="SlotMachine10000" x="19" y="19" width="1038" height="852"/>
+	<SubTexture name="SlotMachine10001" x="19" y="19" width="1038" height="852"/>
+	<SubTexture name="SlotMachine10002" x="1125" y="19" width="1038" height="852"/>
+	<SubTexture name="SlotMachine10003" x="1125" y="19" width="1038" height="852"/>
+	<SubTexture name="SlotMachine10004" x="2231" y="19" width="1038" height="852"/>
+	<SubTexture name="SlotMachine10005" x="2231" y="19" width="1038" height="852"/>
+	<SubTexture name="SlotMachine10006" x="19" y="939" width="1038" height="852"/>
+	<SubTexture name="SlotMachine10007" x="19" y="939" width="1038" height="852"/>
+	<SubTexture name="SlotMachine10008" x="1125" y="939" width="1038" height="852"/>
+	<SubTexture name="SlotMachine10009" x="1125" y="939" width="1038" height="852"/>
+	<SubTexture name="SlotMachine10010" x="2231" y="939" width="1038" height="852"/>
+	<SubTexture name="SlotMachine10011" x="2231" y="939" width="1038" height="852"/>
+	<SubTexture name="SlotMachine10012" x="19" y="1859" width="1038" height="852"/>
+	<SubTexture name="SlotMachine10013" x="19" y="1859" width="1038" height="852"/>
+	<SubTexture name="SlotMachine10014" x="1125" y="1859" width="1038" height="852"/>
+</TextureAtlas>

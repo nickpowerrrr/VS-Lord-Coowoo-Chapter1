@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Portal.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="portal0000" x="2" y="2" width="1584" height="1739" frameX="-109" frameY="-41" frameWidth="1823" frameHeight="1812"/>
+	<SubTexture name="portal0001" x="2" y="2" width="1584" height="1739" frameX="-109" frameY="-41" frameWidth="1823" frameHeight="1812"/>
+	<SubTexture name="portal0002" x="1588" y="2" width="1686" height="1802" frameX="-83" frameY="-10" frameWidth="1823" frameHeight="1812"/>
+	<SubTexture name="portal0003" x="1588" y="2" width="1686" height="1802" frameX="-83" frameY="-10" frameWidth="1823" frameHeight="1812"/>
+	<SubTexture name="portal0004" x="3276" y="2" width="1654" height="1733" frameX="-29" frameY="-32" frameWidth="1823" frameHeight="1812"/>
+	<SubTexture name="portal0005" x="3276" y="2" width="1654" height="1733" frameX="-29" frameY="-32" frameWidth="1823" frameHeight="1812"/>
+	<SubTexture name="portal0006" x="4932" y="2" width="1749" height="1797" frameX="0" frameY="0" frameWidth="1823" frameHeight="1812"/>
+	<SubTexture name="portal0007" x="4932" y="2" width="1749" height="1797" frameX="0" frameY="0" frameWidth="1823" frameHeight="1812"/>
+	<SubTexture name="portal0008" x="2" y="1806" width="1677" height="1723" frameX="-129" frameY="-44" frameWidth="1823" frameHeight="1812"/>
+	<SubTexture name="portal0009" x="2" y="1806" width="1677" height="1723" frameX="-129" frameY="-44" frameWidth="1823" frameHeight="1812"/>
+	<SubTexture name="portal0010" x="1681" y="1806" width="1728" height="1786" frameX="-95" frameY="-13" frameWidth="1823" frameHeight="1812"/>
+	<SubTexture name="portal0011" x="1681" y="1806" width="1728" height="1786" frameX="-95" frameY="-13" frameWidth="1823" frameHeight="1812"/>
+</TextureAtlas>

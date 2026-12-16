@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Floating3Island.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="holefloating0000" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-9" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0001" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-11" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0002" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-13" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0003" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-15" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0004" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-17" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0005" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-20" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0006" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-23" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0007" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-27" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0008" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-30" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0009" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-34" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0010" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-38" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0011" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-43" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0012" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-34" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0013" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-26" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0014" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-20" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0015" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-14" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0016" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-10" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0017" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-7" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0018" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-4" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0019" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-2" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0020" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-1" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0021" x="2" y="2" width="1428" height="1098" frameX="0" frameY="0" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0022" x="2" y="2" width="1428" height="1098" frameX="0" frameY="0" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0023" x="2" y="2" width="1428" height="1098" frameX="0" frameY="0" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0024" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-1" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0025" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-1" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0026" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-2" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0027" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-3" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0028" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-3" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0029" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-4" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0030" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-4" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0031" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-4" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0032" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-5" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0033" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-5" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0034" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-6" frameWidth="1428" frameHeight="1141"/>
+	<SubTexture name="holefloating0035" x="2" y="2" width="1428" height="1098" frameX="0" frameY="-7" frameWidth="1428" frameHeight="1141"/>
+</TextureAtlas>

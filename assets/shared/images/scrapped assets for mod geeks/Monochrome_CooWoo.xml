@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Monochrome_CooWoo.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="MonochromeCooWooDown0000" x="0" y="0" width="330" height="368" frameX="0" frameY="-16" frameWidth="429" frameHeight="384"/>
+	<SubTexture name="MonochromeCooWooDown0001" x="330" y="0" width="332" height="354" frameX="-7" frameY="-8" frameWidth="429" frameHeight="384"/>
+	<SubTexture name="MonochromeCooWooDown0002" x="662" y="0" width="370" height="335" frameX="-16" frameY="0" frameWidth="429" frameHeight="384"/>
+	<SubTexture name="MonochromeCooWooDown0003" x="1032" y="0" width="413" height="335" frameX="-16" frameY="0" frameWidth="429" frameHeight="384"/>
+	<SubTexture name="MonochromeCooWooDown0004" x="1445" y="0" width="361" height="335" frameX="-16" frameY="0" frameWidth="429" frameHeight="384"/>
+	<SubTexture name="MonochromeCooWooDown0005" x="1806" y="0" width="406" height="338" frameX="-16" frameY="0" frameWidth="429" frameHeight="384"/>
+	<SubTexture name="MonochromeCooWooDown0006" x="2212" y="0" width="358" height="334" frameX="-16" frameY="0" frameWidth="429" frameHeight="384"/>
+	<SubTexture name="MonochromeCooWooIdle0000" x="2570" y="0" width="316" height="578" frameX="0" frameY="-12" frameWidth="316" frameHeight="590"/>
+	<SubTexture name="MonochromeCooWooIdle0001" x="2570" y="0" width="316" height="578" frameX="0" frameY="-12" frameWidth="316" frameHeight="590"/>
+	<SubTexture name="MonochromeCooWooIdle0002" x="2886" y="0" width="314" height="580" frameX="-1" frameY="-10" frameWidth="316" frameHeight="590"/>
+	<SubTexture name="MonochromeCooWooIdle0003" x="2886" y="0" width="314" height="580" frameX="-1" frameY="-10" frameWidth="316" frameHeight="590"/>
+	<SubTexture name="MonochromeCooWooIdle0004" x="3200" y="0" width="306" height="585" frameX="-5" frameY="-5" frameWidth="316" frameHeight="590"/>
+	<SubTexture name="MonochromeCooWooIdle0005" x="3200" y="0" width="306" height="585" frameX="-5" frameY="-5" frameWidth="316" frameHeight="590"/>
+	<SubTexture name="MonochromeCooWooIdle0006" x="3506" y="0" width="302" height="588" frameX="-7" frameY="-2" frameWidth="316" frameHeight="590"/>
+	<SubTexture name="MonochromeCooWooIdle0007" x="3506" y="0" width="302" height="588" frameX="-7" frameY="-2" frameWidth="316" frameHeight="590"/>
+	<SubTexture name="MonochromeCooWooIdle0008" x="0" y="588" width="300" height="590" frameX="-8" frameY="0" frameWidth="316" frameHeight="590"/>
+	<SubTexture name="MonochromeCooWooIdle0009" x="0" y="588" width="300" height="590" frameX="-8" frameY="0" frameWidth="316" frameHeight="590"/>
+	<SubTexture name="MonochromeCooWooIdle0010" x="0" y="588" width="300" height="590" frameX="-8" frameY="0" frameWidth="316" frameHeight="590"/>
+	<SubTexture name="MonochromeCooWooIdle0011" x="0" y="588" width="300" height="590" frameX="-8" frameY="0" frameWidth="316" frameHeight="590"/>
+	<SubTexture name="MonochromeCooWooIdle0012" x="0" y="588" width="300" height="590" frameX="-8" frameY="0" frameWidth="316" frameHeight="590"/>
+	<SubTexture name="MonochromeCooWooIdle0013" x="0" y="588" width="300" height="590" frameX="-8" frameY="0" frameWidth="316" frameHeight="590"/>
+	<SubTexture name="MonochromeCooWooIdle0014" x="0" y="588" width="300" height="590" frameX="-8" frameY="0" frameWidth="316" frameHeight="590"/>
+	<SubTexture name="MonochromeCooWooIdle0015" x="0" y="588" width="300" height="590" frameX="-8" frameY="0" frameWidth="316" frameHeight="590"/>
+	<SubTexture name="MonochromeCooWooLeft0000" x="300" y="588" width="420" height="580" frameX="0" frameY="-6" frameWidth="453" frameHeight="586"/>
+	<SubTexture name="MonochromeCooWooLeft0001" x="720" y="588" width="399" height="581" frameX="-24" frameY="-5" frameWidth="453" frameHeight="586"/>
+	<SubTexture name="MonochromeCooWooLeft0002" x="1119" y="588" width="388" height="586" frameX="-39" frameY="0" frameWidth="453" frameHeight="586"/>
+	<SubTexture name="MonochromeCooWooLeft0003" x="1507" y="588" width="427" height="586" frameX="-26" frameY="0" frameWidth="453" frameHeight="586"/>
+	<SubTexture name="MonochromeCooWooLeft0004" x="1934" y="588" width="422" height="586" frameX="-5" frameY="0" frameWidth="453" frameHeight="586"/>
+	<SubTexture name="MonochromeCooWooLeft0005" x="2356" y="588" width="431" height="586" frameX="-21" frameY="0" frameWidth="453" frameHeight="586"/>
+	<SubTexture name="MonochromeCooWooLeft0006" x="2787" y="588" width="366" height="586" frameX="-61" frameY="0" frameWidth="453" frameHeight="586"/>
+	<SubTexture name="MonochromeCooWooRight0000" x="3153" y="588" width="369" height="576" frameX="-8" frameY="-2" frameWidth="377" frameHeight="580"/>
+	<SubTexture name="MonochromeCooWooRight0001" x="3522" y="588" width="372" height="570" frameX="-3" frameY="-9" frameWidth="377" frameHeight="580"/>
+	<SubTexture name="MonochromeCooWooRight0002" x="0" y="1178" width="362" height="580" frameX="0" frameY="0" frameWidth="377" frameHeight="580"/>
+	<SubTexture name="MonochromeCooWooRight0003" x="0" y="1178" width="362" height="580" frameX="0" frameY="0" frameWidth="377" frameHeight="580"/>
+	<SubTexture name="MonochromeCooWooRight0004" x="0" y="1178" width="362" height="580" frameX="0" frameY="0" frameWidth="377" frameHeight="580"/>
+	<SubTexture name="MonochromeCooWooRight0005" x="0" y="1178" width="362" height="580" frameX="0" frameY="0" frameWidth="377" frameHeight="580"/>
+	<SubTexture name="MonochromeCooWooRight0006" x="0" y="1178" width="362" height="580" frameX="0" frameY="0" frameWidth="377" frameHeight="580"/>
+	<SubTexture name="MonochromeCooWooUp0000" x="362" y="1178" width="300" height="614" frameX="-33" frameY="0" frameWidth="383" frameHeight="614"/>
+	<SubTexture name="MonochromeCooWooUp0001" x="662" y="1178" width="300" height="601" frameX="-33" frameY="-13" frameWidth="383" frameHeight="614"/>
+	<SubTexture name="MonochromeCooWooUp0002" x="962" y="1178" width="313" height="596" frameX="-30" frameY="-18" frameWidth="383" frameHeight="614"/>
+	<SubTexture name="MonochromeCooWooUp0003" x="1275" y="1178" width="364" height="596" frameX="-19" frameY="-18" frameWidth="383" frameHeight="614"/>
+	<SubTexture name="MonochromeCooWooUp0004" x="1639" y="1178" width="335" height="596" frameX="0" frameY="-18" frameWidth="383" frameHeight="614"/>
+	<SubTexture name="MonochromeCooWooUp0005" x="1974" y="1178" width="364" height="596" frameX="-13" frameY="-18" frameWidth="383" frameHeight="614"/>
+	<SubTexture name="MonochromeCooWooUp0006" x="2338" y="1178" width="300" height="596" frameX="-33" frameY="-18" frameWidth="383" frameHeight="614"/>
+</TextureAtlas>

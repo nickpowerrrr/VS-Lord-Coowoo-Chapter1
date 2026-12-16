@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="cookie ghost.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="cookie ghost0000" x="19" y="19" width="782" height="945"/>
+	<SubTexture name="cookie ghost0001" x="869" y="19" width="782" height="945"/>
+	<SubTexture name="cookie ghost0002" x="19" y="1032" width="782" height="945"/>
+	<SubTexture name="cookie ghost0003" x="19" y="19" width="782" height="945"/>
+	<SubTexture name="cookie ghost0004" x="869" y="19" width="782" height="945"/>
+	<SubTexture name="cookie ghost0005" x="19" y="1032" width="782" height="945"/>
+	<SubTexture name="cookie ghost0006" x="19" y="19" width="782" height="945"/>
+	<SubTexture name="cookie ghost0007" x="869" y="19" width="782" height="945"/>
+	<SubTexture name="cookie ghost0008" x="19" y="1032" width="782" height="945"/>
+	<SubTexture name="cookie ghost0009" x="19" y="19" width="782" height="945"/>
+	<SubTexture name="cookie ghost0010" x="869" y="19" width="782" height="945"/>
+	<SubTexture name="cookie ghost0011" x="19" y="1032" width="782" height="945"/>
+	<SubTexture name="cookie ghost0012" x="19" y="19" width="782" height="945"/>
+	<SubTexture name="cookie ghost0013" x="869" y="19" width="782" height="945"/>
+	<SubTexture name="cookie ghost0014" x="19" y="1032" width="782" height="945"/>
+</TextureAtlas>

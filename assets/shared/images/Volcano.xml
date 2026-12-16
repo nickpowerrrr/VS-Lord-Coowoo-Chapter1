@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Volcano.png">
+	<!-- Created with Adobe Animate version 22.0.8.217 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="thatanimatedpart0000" x="10" y="10" width="1591" height="1967" frameX="0" frameY="-12" frameWidth="1591" frameHeight="1979"/>
+	<SubTexture name="thatanimatedpart0001" x="10" y="10" width="1591" height="1967" frameX="0" frameY="-12" frameWidth="1591" frameHeight="1979"/>
+	<SubTexture name="thatanimatedpart0002" x="1606" y="10" width="1591" height="1979"/>
+	<SubTexture name="thatanimatedpart0003" x="1606" y="10" width="1591" height="1979"/>
+	<SubTexture name="thatanimatedpart0004" x="1606" y="10" width="1591" height="1979"/>
+	<SubTexture name="thatanimatedpart0005" x="10" y="1994" width="1591" height="1966" frameX="0" frameY="-13" frameWidth="1591" frameHeight="1979"/>
+	<SubTexture name="thatanimatedpart0006" x="10" y="1994" width="1591" height="1966" frameX="0" frameY="-13" frameWidth="1591" frameHeight="1979"/>
+	<SubTexture name="thatanimatedpart0007" x="10" y="1994" width="1591" height="1966" frameX="0" frameY="-13" frameWidth="1591" frameHeight="1979"/>
+</TextureAtlas>

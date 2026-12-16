@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="randomahhmovingpartinthebg.png">
+	<!-- Created with Adobe Animate version 22.0.8.217 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="thatfunnyanimatedpartatthebg0000" x="10" y="10" width="697" height="1698" frameX="-6" frameY="0" frameWidth="703" frameHeight="1698"/>
+	<SubTexture name="thatfunnyanimatedpartatthebg0001" x="712" y="10" width="691" height="1629" frameX="0" frameY="-28" frameWidth="703" frameHeight="1698"/>
+	<SubTexture name="thatfunnyanimatedpartatthebg0002" x="712" y="10" width="691" height="1629" frameX="0" frameY="-28" frameWidth="703" frameHeight="1698"/>
+	<SubTexture name="thatfunnyanimatedpartatthebg0003" x="1408" y="10" width="668" height="1665" frameX="-15" frameY="-12" frameWidth="703" frameHeight="1698"/>
+	<SubTexture name="thatfunnyanimatedpartatthebg0004" x="1408" y="10" width="668" height="1665" frameX="-15" frameY="-12" frameWidth="703" frameHeight="1698"/>
+</TextureAtlas>

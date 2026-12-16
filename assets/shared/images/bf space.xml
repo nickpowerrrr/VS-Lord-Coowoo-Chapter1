@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bf space.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="spacebar0000" x="2" y="2" width="702" height="555"/>
+	<SubTexture name="spacebar0001" x="706" y="2" width="702" height="555"/>
+	<SubTexture name="spacebar0002" x="1410" y="2" width="702" height="555"/>
+	<SubTexture name="spacebar0003" x="2114" y="2" width="702" height="555"/>
+	<SubTexture name="spacebar0004" x="2818" y="2" width="702" height="555"/>
+	<SubTexture name="spacebar0005" x="2" y="559" width="702" height="555"/>
+	<SubTexture name="spacebar0006" x="706" y="559" width="702" height="555"/>
+	<SubTexture name="spacebar0007" x="1410" y="559" width="702" height="555"/>
+	<SubTexture name="spacebar0008" x="2114" y="559" width="702" height="555"/>
+	<SubTexture name="spacebar0009" x="706" y="559" width="702" height="555"/>
+	<SubTexture name="spacebar0010" x="2818" y="559" width="702" height="555"/>
+	<SubTexture name="spacebar0011" x="2" y="1116" width="702" height="555"/>
+	<SubTexture name="spacebar0012" x="706" y="1116" width="702" height="555"/>
+	<SubTexture name="spacebar0013" x="1410" y="1116" width="702" height="555"/>
+	<SubTexture name="spacebar0014" x="2114" y="559" width="702" height="555"/>
+	<SubTexture name="spacebar0015" x="706" y="559" width="702" height="555"/>
+	<SubTexture name="spacebar0016" x="2818" y="559" width="702" height="555"/>
+	<SubTexture name="spacebar0017" x="2" y="1116" width="702" height="555"/>
+	<SubTexture name="spacebar0018" x="706" y="1116" width="702" height="555"/>
+	<SubTexture name="spacebar0019" x="1410" y="1116" width="702" height="555"/>
+	<SubTexture name="spacebar0020" x="2114" y="559" width="702" height="555"/>
+	<SubTexture name="spacebar0021" x="706" y="559" width="702" height="555"/>
+	<SubTexture name="spacebar0022" x="2818" y="559" width="702" height="555"/>
+	<SubTexture name="spacebar0023" x="2" y="1116" width="702" height="555"/>
+	<SubTexture name="spacebar0024" x="2114" y="1116" width="702" height="555"/>
+</TextureAtlas>

@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Floating1Island.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="upsidefloating0000" x="2" y="2" width="1288" height="996" frameX="0" frameY="-3" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0001" x="2" y="2" width="1288" height="996" frameX="0" frameY="-4" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0002" x="2" y="2" width="1288" height="996" frameX="0" frameY="-4" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0003" x="2" y="2" width="1288" height="996" frameX="0" frameY="-4" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0004" x="2" y="2" width="1288" height="996" frameX="0" frameY="-5" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0005" x="2" y="2" width="1288" height="996" frameX="0" frameY="-5" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0006" x="2" y="2" width="1288" height="996" frameX="0" frameY="-6" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0007" x="2" y="2" width="1288" height="996" frameX="0" frameY="-7" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0008" x="2" y="2" width="1288" height="996" frameX="0" frameY="-9" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0009" x="2" y="2" width="1288" height="996" frameX="0" frameY="-11" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0010" x="2" y="2" width="1288" height="996" frameX="0" frameY="-13" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0011" x="2" y="2" width="1288" height="996" frameX="0" frameY="-15" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0012" x="2" y="2" width="1288" height="996" frameX="0" frameY="-17" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0013" x="2" y="2" width="1288" height="996" frameX="0" frameY="-20" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0014" x="2" y="2" width="1288" height="996" frameX="0" frameY="-23" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0015" x="2" y="2" width="1288" height="996" frameX="0" frameY="-26" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0016" x="2" y="2" width="1288" height="996" frameX="0" frameY="-30" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0017" x="2" y="2" width="1288" height="996" frameX="0" frameY="-34" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0018" x="2" y="2" width="1288" height="996" frameX="0" frameY="-38" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0019" x="2" y="2" width="1288" height="996" frameX="0" frameY="-42" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0020" x="2" y="2" width="1288" height="996" frameX="0" frameY="-34" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0021" x="2" y="2" width="1288" height="996" frameX="0" frameY="-26" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0022" x="2" y="2" width="1288" height="996" frameX="0" frameY="-20" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0023" x="2" y="2" width="1288" height="996" frameX="0" frameY="-14" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0024" x="2" y="2" width="1288" height="996" frameX="0" frameY="-10" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0025" x="2" y="2" width="1288" height="996" frameX="0" frameY="-7" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0026" x="2" y="2" width="1288" height="996" frameX="0" frameY="-4" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0027" x="2" y="2" width="1288" height="996" frameX="0" frameY="-2" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0028" x="2" y="2" width="1288" height="996" frameX="0" frameY="-1" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0029" x="2" y="2" width="1288" height="996" frameX="0" frameY="0" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0030" x="2" y="2" width="1288" height="996" frameX="0" frameY="0" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0031" x="2" y="2" width="1288" height="996" frameX="0" frameY="0" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0032" x="2" y="2" width="1288" height="996" frameX="0" frameY="-1" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0033" x="2" y="2" width="1288" height="996" frameX="0" frameY="-1" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0034" x="2" y="2" width="1288" height="996" frameX="0" frameY="-2" frameWidth="1288" frameHeight="1039"/>
+	<SubTexture name="upsidefloating0035" x="2" y="2" width="1288" height="996" frameX="0" frameY="-3" frameWidth="1288" frameHeight="1039"/>
+</TextureAtlas>

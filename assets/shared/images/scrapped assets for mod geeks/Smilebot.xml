@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Free texture packer v0.6.7 http://free-tex-packer.com
+-->
+<TextureAtlas imagePath="Smilebot.png" width="3843" height="2071">
+  <SubTexture name="smile_idle0003" x="0" y="0"  width="768" height="1024" frameX="-0" frameY="-0" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_up0001" x="0" y="1024"  width="672" height="750" frameX="-65" frameY="-0" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_down0003" x="672" y="1024"  width="768" height="609" frameX="-0" frameY="-143" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_down0002" x="672" y="1633"  width="449" height="438" frameX="-319" frameY="-313" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_down0001" x="1121" y="1633"  width="456" height="431" frameX="-312" frameY="-318" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_idle0002" x="768" y="0"  width="768" height="609" frameX="-0" frameY="-143" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_idle0004" x="1440" y="609"  width="768" height="609" frameX="-0" frameY="-143" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_idle0001" x="1536" y="0"  width="737" height="609" frameX="-0" frameY="-143" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_left0003" x="1577" y="1218"  width="737" height="604" frameX="-0" frameY="-143" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_up0002" x="2208" y="609"  width="407" height="522" frameX="-330" frameY="-229" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_shoot0001" x="2314" y="0"  width="494" height="500" frameX="-274" frameY="-251" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="Untitled207_20230109221915" x="2808" y="0"  width="491" height="496" frameX="-277" frameY="-255" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_shoot0002" x="3299" y="0"  width="491" height="496" frameX="-277" frameY="-255" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_left0001" x="2314" y="1131"  width="427" height="464" frameX="-311" frameY="-284" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_left0002" x="2615" y="1595"  width="424" height="464" frameX="-314" frameY="-284" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_right0003" x="3039" y="1595"  width="404" height="455" frameX="-331" frameY="-284" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_right0001" x="3443" y="1595"  width="400" height="453" frameX="-333" frameY="-285" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_right0002" x="2615" y="500"  width="400" height="453" frameX="-333" frameY="-284" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_idle0008" x="1536" y="0"  width="737" height="609" frameX="-0" frameY="-143" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_idle0007" x="768" y="0"  width="768" height="609" frameX="-0" frameY="-143" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_idle0006" x="0" y="0"  width="768" height="1024" frameX="-0" frameY="-0" frameWidth="768" frameHeight="1024"/>
+  <SubTexture name="smile_idle0005" x="1440" y="609"  width="768" height="609" frameX="-0" frameY="-143" frameWidth="768" frameHeight="1024"/>
+</TextureAtlas>

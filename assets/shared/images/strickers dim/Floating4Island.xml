@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Floating4Island.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="pixelfloating0000" x="2" y="2" width="848" height="569" frameX="0" frameY="-37" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0001" x="2" y="2" width="848" height="569" frameX="0" frameY="-39" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0002" x="2" y="2" width="848" height="569" frameX="0" frameY="-40" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0003" x="2" y="2" width="848" height="569" frameX="0" frameY="-41" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0004" x="2" y="2" width="848" height="569" frameX="0" frameY="-41" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0005" x="2" y="2" width="848" height="569" frameX="0" frameY="-41" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0006" x="2" y="2" width="848" height="569" frameX="0" frameY="-41" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0007" x="2" y="2" width="848" height="569" frameX="0" frameY="-40" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0008" x="2" y="2" width="848" height="569" frameX="0" frameY="-39" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0009" x="2" y="2" width="848" height="569" frameX="0" frameY="-39" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0010" x="2" y="2" width="848" height="569" frameX="0" frameY="-38" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0011" x="2" y="2" width="848" height="569" frameX="0" frameY="-38" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0012" x="2" y="2" width="848" height="569" frameX="0" frameY="-38" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0013" x="2" y="2" width="848" height="569" frameX="0" frameY="-37" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0014" x="2" y="2" width="848" height="569" frameX="0" frameY="-37" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0015" x="2" y="2" width="848" height="569" frameX="0" frameY="-36" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0016" x="2" y="2" width="848" height="569" frameX="0" frameY="-35" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0017" x="2" y="2" width="848" height="569" frameX="0" frameY="-34" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0018" x="2" y="2" width="848" height="569" frameX="0" frameY="-33" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0019" x="2" y="2" width="848" height="569" frameX="0" frameY="-31" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0020" x="2" y="2" width="848" height="569" frameX="0" frameY="-29" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0021" x="2" y="2" width="848" height="569" frameX="0" frameY="-27" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0022" x="2" y="2" width="848" height="569" frameX="0" frameY="-24" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0023" x="2" y="2" width="848" height="569" frameX="0" frameY="-22" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0024" x="2" y="2" width="848" height="569" frameX="0" frameY="-19" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0025" x="2" y="2" width="848" height="569" frameX="0" frameY="-15" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0026" x="2" y="2" width="848" height="569" frameX="0" frameY="-12" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0027" x="2" y="2" width="848" height="569" frameX="0" frameY="-8" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0028" x="2" y="2" width="848" height="569" frameX="0" frameY="-4" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0029" x="2" y="2" width="848" height="569" frameX="0" frameY="0" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0030" x="2" y="2" width="848" height="569" frameX="0" frameY="-8" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0031" x="2" y="2" width="848" height="569" frameX="0" frameY="-16" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0032" x="2" y="2" width="848" height="569" frameX="0" frameY="-22" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0033" x="2" y="2" width="848" height="569" frameX="0" frameY="-27" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0034" x="2" y="2" width="848" height="569" frameX="0" frameY="-32" frameWidth="848" frameHeight="610"/>
+	<SubTexture name="pixelfloating0035" x="2" y="2" width="848" height="569" frameX="0" frameY="-35" frameWidth="848" frameHeight="610"/>
+</TextureAtlas>

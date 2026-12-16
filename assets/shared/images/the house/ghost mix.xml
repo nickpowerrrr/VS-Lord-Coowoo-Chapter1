@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="ghost mix.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="ghost mix wtf0000" x="19" y="19" width="572" height="947"/>
+	<SubTexture name="ghost mix wtf0001" x="659" y="19" width="572" height="947"/>
+	<SubTexture name="ghost mix wtf0002" x="1299" y="19" width="572" height="947"/>
+	<SubTexture name="ghost mix wtf0003" x="19" y="19" width="572" height="947"/>
+	<SubTexture name="ghost mix wtf0004" x="659" y="19" width="572" height="947"/>
+	<SubTexture name="ghost mix wtf0005" x="1299" y="19" width="572" height="947"/>
+	<SubTexture name="ghost mix wtf0006" x="19" y="19" width="572" height="947"/>
+	<SubTexture name="ghost mix wtf0007" x="659" y="19" width="572" height="947"/>
+	<SubTexture name="ghost mix wtf0008" x="1299" y="19" width="572" height="947"/>
+	<SubTexture name="ghost mix wtf0009" x="19" y="19" width="572" height="947"/>
+	<SubTexture name="ghost mix wtf0010" x="659" y="19" width="572" height="947"/>
+	<SubTexture name="ghost mix wtf0011" x="1299" y="19" width="572" height="947"/>
+	<SubTexture name="ghost mix wtf0012" x="19" y="19" width="572" height="947"/>
+	<SubTexture name="ghost mix wtf0013" x="659" y="19" width="572" height="947"/>
+	<SubTexture name="ghost mix wtf0014" x="1299" y="19" width="572" height="947"/>
+</TextureAtlas>

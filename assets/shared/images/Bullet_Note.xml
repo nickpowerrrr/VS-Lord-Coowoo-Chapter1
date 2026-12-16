@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Bullet_Note.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="blue0000" x="19" y="19" width="160" height="163"/>
+	<SubTexture name="green0000" x="247" y="19" width="160" height="164"/>
+	<SubTexture name="purple0000" x="19" y="251" width="163" height="160"/>
+	<SubTexture name="red0000" x="250" y="251" width="163" height="161"/>
+</TextureAtlas>

@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="happi mix.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="mix bg0000" x="19" y="19" width="426" height="751"/>
+	<SubTexture name="mix bg0001" x="19" y="19" width="426" height="751"/>
+	<SubTexture name="mix bg0002" x="513" y="19" width="426" height="751"/>
+	<SubTexture name="mix bg0003" x="513" y="19" width="426" height="751"/>
+	<SubTexture name="mix bg0004" x="1007" y="19" width="426" height="751"/>
+	<SubTexture name="mix bg0005" x="1007" y="19" width="426" height="751"/>
+	<SubTexture name="mix bg0006" x="1501" y="19" width="426" height="751"/>
+	<SubTexture name="mix bg0007" x="1501" y="19" width="426" height="751"/>
+	<SubTexture name="mix bg0008" x="1501" y="19" width="426" height="751"/>
+	<SubTexture name="mix bg0009" x="1501" y="19" width="426" height="751"/>
+	<SubTexture name="mix bg0010" x="1501" y="19" width="426" height="751"/>
+	<SubTexture name="mix bg0011" x="1501" y="19" width="426" height="751"/>
+	<SubTexture name="mix bg0012" x="1501" y="19" width="426" height="751"/>
+	<SubTexture name="mix bg0013" x="1501" y="19" width="426" height="751"/>
+	<SubTexture name="mix bg0014" x="19" y="838" width="426" height="751"/>
+</TextureAtlas>

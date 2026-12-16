@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="lord coowoo remastered.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="LordCoowooDown0000" x="0" y="0" width="396" height="410" frameX="0" frameY="-111" frameWidth="396" frameHeight="525"/>
+	<SubTexture name="LordCoowooDown0001" x="396" y="0" width="386" height="419" frameX="-4" frameY="-103" frameWidth="396" frameHeight="525"/>
+	<SubTexture name="LordCoowooDown0002" x="782" y="0" width="292" height="425" frameX="-51" frameY="-98" frameWidth="396" frameHeight="525"/>
+	<SubTexture name="LordCoowooDown0003" x="1074" y="0" width="278" height="514" frameX="-54" frameY="-9" frameWidth="396" frameHeight="525"/>
+	<SubTexture name="LordCoowooDown0004" x="1352" y="0" width="267" height="525" frameX="-62" frameY="0" frameWidth="396" frameHeight="525"/>
+	<SubTexture name="LordCoowooDown0005" x="1619" y="0" width="267" height="525" frameX="-62" frameY="0" frameWidth="396" frameHeight="525"/>
+	<SubTexture name="LordCoowooIdle0000" x="1886" y="0" width="268" height="527" frameX="-3" frameY="0" frameWidth="273" frameHeight="527"/>
+	<SubTexture name="LordCoowooIdle0001" x="1886" y="0" width="268" height="527" frameX="-3" frameY="0" frameWidth="273" frameHeight="527"/>
+	<SubTexture name="LordCoowooIdle0002" x="2154" y="0" width="273" height="524" frameX="0" frameY="-3" frameWidth="273" frameHeight="527"/>
+	<SubTexture name="LordCoowooIdle0003" x="2427" y="0" width="273" height="522" frameX="0" frameY="-5" frameWidth="273" frameHeight="527"/>
+	<SubTexture name="LordCoowooIdle0004" x="2427" y="0" width="273" height="522" frameX="0" frameY="-5" frameWidth="273" frameHeight="527"/>
+	<SubTexture name="LordCoowooIdle0005" x="2700" y="0" width="267" height="524" frameX="-3" frameY="-3" frameWidth="273" frameHeight="527"/>
+	<SubTexture name="LordCoowooIdle0006" x="2967" y="0" width="267" height="525" frameX="-3" frameY="-2" frameWidth="273" frameHeight="527"/>
+	<SubTexture name="LordCoowooLeft0000" x="3234" y="0" width="395" height="441" frameX="0" frameY="-87" frameWidth="454" frameHeight="530"/>
+	<SubTexture name="LordCoowooLeft0001" x="3629" y="0" width="396" height="442" frameX="-1" frameY="-86" frameWidth="454" frameHeight="530"/>
+	<SubTexture name="LordCoowooLeft0002" x="0" y="527" width="338" height="448" frameX="-97" frameY="-82" frameWidth="454" frameHeight="530"/>
+	<SubTexture name="LordCoowooLeft0003" x="0" y="527" width="338" height="448" frameX="-97" frameY="-82" frameWidth="454" frameHeight="530"/>
+	<SubTexture name="LordCoowooLeft0004" x="338" y="527" width="268" height="522" frameX="-182" frameY="-1" frameWidth="454" frameHeight="530"/>
+	<SubTexture name="LordCoowooLeft0005" x="606" y="527" width="268" height="525" frameX="-186" frameY="0" frameWidth="454" frameHeight="530"/>
+	<SubTexture name="LordCoowooLeft0006" x="1619" y="0" width="267" height="525" frameX="-186" frameY="0" frameWidth="396" frameHeight="525"/>
+	<SubTexture name="LordCoowooRight0000" x="874" y="527" width="466" height="442" frameX="-2" frameY="-95" frameWidth="468" frameHeight="539"/>
+	<SubTexture name="LordCoowooRight0001" x="1340" y="527" width="459" height="442" frameX="0" frameY="-95" frameWidth="468" frameHeight="539"/>
+	<SubTexture name="LordCoowooRight0002" x="1799" y="527" width="403" height="450" frameX="-24" frameY="-89" frameWidth="468" frameHeight="539"/>
+	<SubTexture name="LordCoowooRight0003" x="1799" y="527" width="403" height="450" frameX="-24" frameY="-89" frameWidth="468" frameHeight="539"/>
+	<SubTexture name="LordCoowooRight0004" x="2202" y="527" width="268" height="532" frameX="-73" frameY="0" frameWidth="468" frameHeight="539"/>
+	<SubTexture name="LordCoowooRight0005" x="2470" y="527" width="268" height="523" frameX="-72" frameY="-9" frameWidth="468" frameHeight="539"/>
+	<SubTexture name="LordCoowooRight0006" x="2738" y="527" width="268" height="523" frameX="-72" frameY="-9" frameWidth="468" frameHeight="539"/>
+	<SubTexture name="LordCoowooUp0000" x="3006" y="527" width="388" height="557" frameX="-10" frameY="0" frameWidth="398" frameHeight="557"/>
+	<SubTexture name="LordCoowooUp0001" x="3394" y="527" width="382" height="552" frameX="-9" frameY="-5" frameWidth="398" frameHeight="557"/>
+	<SubTexture name="LordCoowooUp0002" x="3394" y="527" width="382" height="552" frameX="-9" frameY="-5" frameWidth="398" frameHeight="557"/>
+	<SubTexture name="LordCoowooUp0003" x="0" y="1084" width="340" height="547" frameX="0" frameY="-10" frameWidth="398" frameHeight="557"/>
+	<SubTexture name="LordCoowooUp0004" x="340" y="1084" width="265" height="525" frameX="-33" frameY="-25" frameWidth="398" frameHeight="557"/>
+	<SubTexture name="LordCoowooUp0005" x="605" y="1084" width="273" height="519" frameX="-13" frameY="-31" frameWidth="398" frameHeight="557"/>
+	<SubTexture name="LordCoowooUp0006" x="2967" y="0" width="267" height="525" frameX="-16" frameY="-25" frameWidth="273" frameHeight="527"/>
+</TextureAtlas>
