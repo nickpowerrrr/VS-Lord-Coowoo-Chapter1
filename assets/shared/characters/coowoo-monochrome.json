@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "MonochromeCooWooIdle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				59,
+				46
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "MonochromeCooWooUp",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-32,
+				-370
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "MonochromeCooWooDown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				263,
+				0
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "MonochromeCooWooLeft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-78,
+				-1
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "MonochromeCooWooRight",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Monochrome_CooWoo",
+	"position": [
+		280,
+		0
+	],
+	"healthicon": "coowoo-monochrome",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		0
+	],
+	"camera_position": [
+		-230,
+		149
+	],
+	"sing_duration": 6,
+	"scale": 1.9
+}

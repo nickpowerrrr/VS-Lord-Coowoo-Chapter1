@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-49,
+				120
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "psycho coowoo up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-49,
+				117
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "psycho coowoo down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-49,
+				79
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "psycho coowoo right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				108
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "psycho coowoo left",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-50,
+				108
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "psycho coowoo idle"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/coowoo_depression",
+	"position": [
+		-160,
+		-60
+	],
+	"healthicon": "coowooemo",
+	"flip_x": false,
+	"healthbar_colors": [
+		138,
+		54,
+		6
+	],
+	"camera_position": [
+		50,
+		-410
+	],
+	"sing_duration": 4,
+	"scale": 1.9
+}

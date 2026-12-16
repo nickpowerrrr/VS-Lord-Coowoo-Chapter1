@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				33,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "coowoo new up"
+		},
+		{
+			"offsets": [
+				1,
+				-7
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "coowoo new right"
+		},
+		{
+			"offsets": [
+				75,
+				-37
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "coowoo new down"
+		},
+		{
+			"offsets": [
+				56,
+				-8
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "coowoo new left"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-2
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "coowoo new idle",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/CooWoo_Remastered",
+	"position": [
+		510,
+		360
+	],
+	"healthicon": "coowoo-new",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		240,
+		255
+	],
+	"camera_position": [
+		60,
+		-180
+	],
+	"sing_duration": 4,
+	"scale": 1.4
+}

@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-180,
+				0
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "lovesick left sketch",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-180,
+				0
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "lovesick down sketch",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-180,
+				0
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "lovesick up sketch",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-180,
+				0
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "lovesick right sketch",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-180,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "idle",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/lovesick-normal",
+	"position": [
+		-190,
+		-410
+	],
+	"healthicon": "lord-lovesick",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		59,
+		160
+	],
+	"camera_position": [
+		370,
+		-80
+	],
+	"sing_duration": 6.1,
+	"scale": 1.2
+}

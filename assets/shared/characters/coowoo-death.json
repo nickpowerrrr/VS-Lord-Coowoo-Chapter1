@@ -1,0 +1,56 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "dead-confirm",
+			"indices": [],
+			"name": "BF Dead confirm"
+		},
+		{
+			"offsets": [
+				-450,
+				-191
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "deathLoop",
+			"indices": [],
+			"name": "BF Dead Loop"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "firstDeath",
+			"indices": [],
+			"name": "BF dies"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/coowoo_dead",
+	"position": [
+		-620,
+		130
+	],
+	"healthicon": "coowoo&nugget",
+	"flip_x": true,
+	"healthbar_colors": [
+		84,
+		172,
+		145
+	],
+	"camera_position": [
+		-570,
+		-210
+	],
+	"sing_duration": 4,
+	"scale": 0.8
+}

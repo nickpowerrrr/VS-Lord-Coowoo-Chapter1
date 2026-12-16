@@ -1,0 +1,510 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="new bf coowoo design.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="NewBFAltDown0000" x="10" y="10" width="407" height="339" frameX="0" frameY="-17" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0001" x="10" y="10" width="407" height="339" frameX="0" frameY="-17" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0002" x="422" y="10" width="391" height="346" frameX="-8" frameY="-10" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0003" x="422" y="10" width="391" height="346" frameX="-8" frameY="-10" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0004" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0005" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0006" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0007" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0008" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0009" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0010" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0011" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0012" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0013" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0014" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0015" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0016" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0017" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0018" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0019" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0020" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0021" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0022" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0023" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0024" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0025" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0026" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0027" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0028" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltDown0029" x="818" y="10" width="389" height="356" frameX="-9" frameY="0" frameWidth="407" frameHeight="356"/>
+	<SubTexture name="NewBFAltLeft0000" x="1212" y="10" width="398" height="403" frameX="0" frameY="-8" frameWidth="425" frameHeight="411"/>
+	<SubTexture name="NewBFAltLeft0001" x="1212" y="10" width="398" height="403" frameX="0" frameY="-8" frameWidth="425" frameHeight="411"/>
+	<SubTexture name="NewBFAltLeft0002" x="1615" y="10" width="368" height="411" frameX="-41" frameY="0" frameWidth="425" frameHeight="411"/>
+	<SubTexture name="NewBFAltLeft0003" x="1615" y="10" width="368" height="411" frameX="-41" frameY="0" frameWidth="425" frameHeight="411"/>
+	<SubTexture name="NewBFAltLeft0004" x="1988" y="10" width="336" height="408" frameX="-89" frameY="-3" frameWidth="425" frameHeight="411"/>
+	<SubTexture name="NewBFAltLeft0005" x="1988" y="10" width="336" height="408" frameX="-89" frameY="-3" frameWidth="425" frameHeight="411"/>
+	<SubTexture name="NewBFAltLeft0006" x="1988" y="10" width="336" height="408" frameX="-89" frameY="-3" frameWidth="425" frameHeight="411"/>
+	<SubTexture name="NewBFAltLeft0007" x="1988" y="10" width="336" height="408" frameX="-89" frameY="-3" frameWidth="425" frameHeight="411"/>
+	<SubTexture name="NewBFAltLeft0008" x="1988" y="10" width="336" height="408" frameX="-89" frameY="-3" frameWidth="425" frameHeight="411"/>
+	<SubTexture name="NewBFAltLeft0009" x="1988" y="10" width="336" height="408" frameX="-89" frameY="-3" frameWidth="425" frameHeight="411"/>
+	<SubTexture name="NewBFAltLeft0010" x="1988" y="10" width="336" height="408" frameX="-89" frameY="-3" frameWidth="425" frameHeight="411"/>
+	<SubTexture name="NewBFAltLeft0011" x="1988" y="10" width="336" height="408" frameX="-89" frameY="-3" frameWidth="425" frameHeight="411"/>
+	<SubTexture name="NewBFAltLeft0012" x="1988" y="10" width="336" height="408" frameX="-89" frameY="-3" frameWidth="425" frameHeight="411"/>
+	<SubTexture name="NewBFAltLeft0013" x="1988" y="10" width="336" height="408" frameX="-89" frameY="-3" frameWidth="425" frameHeight="411"/>
+	<SubTexture name="NewBFAltLeft0014" x="1988" y="10" width="336" height="408" frameX="-89" frameY="-3" frameWidth="425" frameHeight="411"/>
+	<SubTexture name="NewBFAltRight0000" x="2329" y="10" width="395" height="417" frameX="-18" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0001" x="2329" y="10" width="395" height="417" frameX="-18" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0002" x="2729" y="10" width="379" height="418" frameX="-12" frameY="0" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0003" x="2729" y="10" width="379" height="418" frameX="-12" frameY="0" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0004" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0005" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0006" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0007" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0008" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0009" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0010" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0011" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0012" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0013" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0014" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0015" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0016" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0017" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0018" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0019" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0020" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0021" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0022" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0023" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0024" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0025" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0026" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0027" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0028" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0029" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0030" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0031" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0032" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0033" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0034" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0035" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0036" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0037" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0038" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0039" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0040" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0041" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0042" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0043" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0044" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0045" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0046" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0047" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0048" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0049" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0050" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0051" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0052" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0053" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0054" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0055" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0056" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0057" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0058" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0059" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0060" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltRight0061" x="3113" y="10" width="343" height="417" frameX="0" frameY="-1" frameWidth="413" frameHeight="418"/>
+	<SubTexture name="NewBFAltUp0000" x="3461" y="10" width="362" height="470" frameX="-11" frameY="0" frameWidth="396" frameHeight="470"/>
+	<SubTexture name="NewBFAltUp0001" x="3461" y="10" width="362" height="470" frameX="-11" frameY="0" frameWidth="396" frameHeight="470"/>
+	<SubTexture name="NewBFAltUp0002" x="3828" y="10" width="385" height="443" frameX="0" frameY="-27" frameWidth="396" frameHeight="470"/>
+	<SubTexture name="NewBFAltUp0003" x="3828" y="10" width="385" height="443" frameX="0" frameY="-27" frameWidth="396" frameHeight="470"/>
+	<SubTexture name="NewBFAltUp0004" x="4218" y="10" width="381" height="439" frameX="-15" frameY="-31" frameWidth="396" frameHeight="470"/>
+	<SubTexture name="NewBFAltUp0005" x="4218" y="10" width="381" height="439" frameX="-15" frameY="-31" frameWidth="396" frameHeight="470"/>
+	<SubTexture name="NewBFAltUp0006" x="4218" y="10" width="381" height="439" frameX="-15" frameY="-31" frameWidth="396" frameHeight="470"/>
+	<SubTexture name="NewBFAltUp0007" x="4218" y="10" width="381" height="439" frameX="-15" frameY="-31" frameWidth="396" frameHeight="470"/>
+	<SubTexture name="NewBFAltUp0008" x="4218" y="10" width="381" height="439" frameX="-15" frameY="-31" frameWidth="396" frameHeight="470"/>
+	<SubTexture name="NewBFAltUp0009" x="4218" y="10" width="381" height="439" frameX="-15" frameY="-31" frameWidth="396" frameHeight="470"/>
+	<SubTexture name="NewBFAltUp0010" x="4218" y="10" width="381" height="439" frameX="-15" frameY="-31" frameWidth="396" frameHeight="470"/>
+	<SubTexture name="NewBFAltUp0011" x="4218" y="10" width="381" height="439" frameX="-15" frameY="-31" frameWidth="396" frameHeight="470"/>
+	<SubTexture name="NewBFAltUp0012" x="4218" y="10" width="381" height="439" frameX="-15" frameY="-31" frameWidth="396" frameHeight="470"/>
+	<SubTexture name="NewBFAltUp0013" x="4218" y="10" width="381" height="439" frameX="-15" frameY="-31" frameWidth="396" frameHeight="470"/>
+	<SubTexture name="NewBFAltUp0014" x="4218" y="10" width="381" height="439" frameX="-15" frameY="-31" frameWidth="396" frameHeight="470"/>
+	<SubTexture name="NewBFDeathEnd0000" x="4604" y="10" width="468" height="286" frameX="0" frameY="-102" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0001" x="5077" y="10" width="538" height="362" frameX="0" frameY="-26" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0002" x="5620" y="10" width="538" height="388"/>
+	<SubTexture name="NewBFDeathEnd0003" x="6163" y="10" width="535" height="378" frameX="0" frameY="-10" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0004" x="6703" y="10" width="529" height="373" frameX="0" frameY="-15" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0005" x="7237" y="10" width="523" height="369" frameX="0" frameY="-19" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0006" x="10" y="485" width="518" height="365" frameX="0" frameY="-23" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0007" x="533" y="485" width="513" height="361" frameX="0" frameY="-27" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0008" x="1051" y="485" width="514" height="361" frameX="0" frameY="-27" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0009" x="1570" y="485" width="515" height="361" frameX="0" frameY="-27" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0010" x="2090" y="485" width="515" height="362" frameX="0" frameY="-26" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0011" x="2610" y="485" width="516" height="362" frameX="0" frameY="-26" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0012" x="3131" y="485" width="517" height="362" frameX="0" frameY="-26" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0013" x="3653" y="485" width="518" height="363" frameX="0" frameY="-25" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0014" x="4176" y="485" width="518" height="363" frameX="0" frameY="-25" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0015" x="4699" y="485" width="519" height="363" frameX="0" frameY="-25" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0016" x="5223" y="485" width="519" height="363" frameX="0" frameY="-25" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0017" x="5747" y="485" width="520" height="364" frameX="0" frameY="-24" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0018" x="6272" y="485" width="521" height="364" frameX="0" frameY="-24" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0019" x="6798" y="485" width="524" height="364" frameX="0" frameY="-24" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0020" x="7327" y="485" width="526" height="364" frameX="0" frameY="-24" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0021" x="10" y="855" width="527" height="364" frameX="0" frameY="-24" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0022" x="542" y="855" width="529" height="364" frameX="0" frameY="-24" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0023" x="1076" y="855" width="530" height="364" frameX="0" frameY="-24" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0024" x="1611" y="855" width="531" height="364" frameX="0" frameY="-24" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0025" x="2147" y="855" width="531" height="374" frameX="0" frameY="-14" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0026" x="2683" y="855" width="517" height="374" frameX="0" frameY="-14" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0027" x="2683" y="855" width="517" height="374" frameX="0" frameY="-14" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0028" x="2683" y="855" width="517" height="374" frameX="0" frameY="-14" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0029" x="2683" y="855" width="517" height="374" frameX="0" frameY="-14" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0030" x="2683" y="855" width="517" height="374" frameX="0" frameY="-14" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0031" x="2683" y="855" width="517" height="374" frameX="0" frameY="-14" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0032" x="2683" y="855" width="517" height="374" frameX="0" frameY="-14" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathEnd0033" x="2683" y="855" width="517" height="374" frameX="0" frameY="-14" frameWidth="538" frameHeight="388"/>
+	<SubTexture name="NewBFDeathLoop0000" x="3205" y="855" width="468" height="272"/>
+	<SubTexture name="NewBFDeathStart0000" x="3678" y="855" width="394" height="405" frameX="-117" frameY="0" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0001" x="4077" y="855" width="356" height="405" frameX="-155" frameY="0" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0002" x="4438" y="855" width="352" height="405" frameX="-153" frameY="0" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0003" x="4795" y="855" width="352" height="405" frameX="-153" frameY="0" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0004" x="5152" y="855" width="347" height="405" frameX="-151" frameY="0" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0005" x="5504" y="855" width="347" height="405" frameX="-151" frameY="0" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0006" x="5856" y="855" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0007" x="5856" y="855" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0008" x="5856" y="855" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0009" x="6208" y="855" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0010" x="6560" y="855" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0011" x="6912" y="855" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0012" x="7264" y="855" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0013" x="7616" y="855" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0014" x="10" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0015" x="10" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0016" x="10" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0017" x="10" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0018" x="10" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0019" x="10" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0020" x="10" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0021" x="10" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0022" x="10" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0023" x="10" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0024" x="362" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0025" x="362" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0026" x="362" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0027" x="714" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0028" x="714" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0029" x="714" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0030" x="1066" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0031" x="1418" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0032" x="1770" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0033" x="2122" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0034" x="2474" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0035" x="2474" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0036" x="2474" y="1265" width="347" height="402" frameX="-149" frameY="-3" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0037" x="2826" y="1265" width="338" height="399" frameX="-134" frameY="-6" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0038" x="2826" y="1265" width="338" height="399" frameX="-134" frameY="-6" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0039" x="3169" y="1265" width="467" height="219" frameX="0" frameY="-214" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0040" x="3169" y="1265" width="467" height="219" frameX="0" frameY="-214" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0041" x="3641" y="1265" width="468" height="219" frameX="-3" frameY="-214" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0042" x="3641" y="1265" width="468" height="219" frameX="-3" frameY="-214" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0043" x="3641" y="1265" width="468" height="219" frameX="-3" frameY="-214" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0044" x="4114" y="1265" width="468" height="293" frameX="-3" frameY="-140" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0045" x="4587" y="1265" width="468" height="293" frameX="-3" frameY="-140" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0046" x="5060" y="1265" width="468" height="292" frameX="-3" frameY="-141" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0047" x="5533" y="1265" width="468" height="291" frameX="-3" frameY="-142" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0048" x="6006" y="1265" width="468" height="290" frameX="-3" frameY="-143" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0049" x="6479" y="1265" width="468" height="288" frameX="-3" frameY="-145" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0050" x="6952" y="1265" width="468" height="285" frameX="-3" frameY="-148" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0051" x="7425" y="1265" width="468" height="282" frameX="-3" frameY="-151" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0052" x="10" y="1672" width="468" height="279" frameX="-3" frameY="-154" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0053" x="483" y="1672" width="468" height="275" frameX="-3" frameY="-158" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0054" x="956" y="1672" width="468" height="271" frameX="-3" frameY="-162" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0055" x="1429" y="1672" width="468" height="272" frameX="-3" frameY="-161" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0056" x="1429" y="1672" width="468" height="272" frameX="-3" frameY="-161" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeathStart0057" x="1429" y="1672" width="468" height="272" frameX="-3" frameY="-161" frameWidth="511" frameHeight="433"/>
+	<SubTexture name="NewBFDeez0000" x="1902" y="1672" width="365" height="404" frameX="-2" frameY="-1" frameWidth="367" frameHeight="405"/>
+	<SubTexture name="NewBFDeez0001" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0002" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0003" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0004" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0005" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0006" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0007" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0008" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0009" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0010" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0011" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0012" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0013" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0014" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0015" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0016" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0017" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0018" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0019" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0020" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0021" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0022" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0023" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0024" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0025" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0026" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0027" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0028" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0029" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0030" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0031" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0032" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0033" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0034" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0035" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0036" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0037" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0038" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0039" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0040" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0041" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0042" x="2272" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0043" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDeez0044" x="2644" y="1672" width="367" height="405"/>
+	<SubTexture name="NewBFDodge0000" x="3016" y="1672" width="356" height="405" frameX="-4" frameY="0" frameWidth="360" frameHeight="405"/>
+	<SubTexture name="NewBFDodge0001" x="3016" y="1672" width="356" height="405" frameX="-4" frameY="0" frameWidth="360" frameHeight="405"/>
+	<SubTexture name="NewBFDodge0002" x="3377" y="1672" width="352" height="405" frameX="-2" frameY="0" frameWidth="360" frameHeight="405"/>
+	<SubTexture name="NewBFDodge0003" x="3377" y="1672" width="352" height="405" frameX="-2" frameY="0" frameWidth="360" frameHeight="405"/>
+	<SubTexture name="NewBFDodge0004" x="3734" y="1672" width="347" height="405" frameX="0" frameY="0" frameWidth="360" frameHeight="405"/>
+	<SubTexture name="NewBFDown0000" x="4086" y="1672" width="337" height="383" frameX="0" frameY="-10" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0001" x="4086" y="1672" width="337" height="383" frameX="0" frameY="-10" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0002" x="4428" y="1672" width="329" height="389" frameX="-4" frameY="-4" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0003" x="4428" y="1672" width="329" height="389" frameX="-4" frameY="-4" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0004" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0005" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0006" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0007" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0008" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0009" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0010" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0011" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0012" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0013" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0014" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0015" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0016" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0017" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0018" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0019" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0020" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0021" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0022" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0023" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0024" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0025" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0026" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0027" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0028" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDown0029" x="4762" y="1672" width="328" height="395" frameX="-4" frameY="0" frameWidth="337" frameHeight="395"/>
+	<SubTexture name="NewBFDream0000" x="5095" y="1672" width="337" height="383" frameX="0" frameY="-6" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0001" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0002" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0003" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0004" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0005" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0006" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0007" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0008" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0009" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0010" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0011" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0012" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0013" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0014" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0015" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0016" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0017" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0018" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0019" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0020" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0021" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0022" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0023" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0024" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0025" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0026" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0027" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0028" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFDream0029" x="5437" y="1672" width="329" height="389" frameX="-4" frameY="0" frameWidth="337" frameHeight="389"/>
+	<SubTexture name="NewBFHAVESEX0000" x="5771" y="1672" width="427" height="408" frameX="0" frameY="0" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0001" x="5771" y="1672" width="427" height="408" frameX="0" frameY="0" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0002" x="6203" y="1672" width="394" height="402" frameX="-21" frameY="-12" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0003" x="6203" y="1672" width="394" height="402" frameX="-21" frameY="-12" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0004" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0005" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0006" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0007" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0008" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0009" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0010" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0011" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0012" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0013" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0014" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0015" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0016" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0017" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0018" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0019" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0020" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0021" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0022" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0023" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0024" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFHAVESEX0025" x="6602" y="1672" width="390" height="405" frameX="-25" frameY="-9" frameWidth="427" frameHeight="414"/>
+	<SubTexture name="NewBFIdle0000" x="6997" y="1672" width="350" height="398" frameX="0" frameY="-7" frameWidth="359" frameHeight="405"/>
+	<SubTexture name="NewBFIdle0001" x="6997" y="1672" width="350" height="398" frameX="0" frameY="-7" frameWidth="359" frameHeight="405"/>
+	<SubTexture name="NewBFIdle0002" x="7352" y="1672" width="350" height="396" frameX="-2" frameY="-9" frameWidth="359" frameHeight="405"/>
+	<SubTexture name="NewBFIdle0003" x="7352" y="1672" width="350" height="396" frameX="-2" frameY="-9" frameWidth="359" frameHeight="405"/>
+	<SubTexture name="NewBFIdle0004" x="7707" y="1672" width="356" height="399" frameX="-3" frameY="-6" frameWidth="359" frameHeight="405"/>
+	<SubTexture name="NewBFIdle0005" x="7707" y="1672" width="356" height="399" frameX="-3" frameY="-6" frameWidth="359" frameHeight="405"/>
+	<SubTexture name="NewBFIdle0006" x="10" y="2085" width="345" height="403" frameX="-3" frameY="-2" frameWidth="359" frameHeight="405"/>
+	<SubTexture name="NewBFIdle0007" x="10" y="2085" width="345" height="403" frameX="-3" frameY="-2" frameWidth="359" frameHeight="405"/>
+	<SubTexture name="NewBFIdle0008" x="360" y="2085" width="341" height="405" frameX="-3" frameY="0" frameWidth="359" frameHeight="405"/>
+	<SubTexture name="NewBFIdle0009" x="360" y="2085" width="341" height="405" frameX="-3" frameY="0" frameWidth="359" frameHeight="405"/>
+	<SubTexture name="NewBFIdle0010" x="360" y="2085" width="341" height="405" frameX="-3" frameY="0" frameWidth="359" frameHeight="405"/>
+	<SubTexture name="NewBFIdle0011" x="360" y="2085" width="341" height="405" frameX="-3" frameY="0" frameWidth="359" frameHeight="405"/>
+	<SubTexture name="NewBFIdle0012" x="360" y="2085" width="341" height="405" frameX="-3" frameY="0" frameWidth="359" frameHeight="405"/>
+	<SubTexture name="NewBFIdle0013" x="360" y="2085" width="341" height="405" frameX="-3" frameY="0" frameWidth="359" frameHeight="405"/>
+	<SubTexture name="NewBFLeft0000" x="706" y="2085" width="334" height="404" frameX="0" frameY="-3" frameWidth="340" frameHeight="407"/>
+	<SubTexture name="NewBFLeft0001" x="706" y="2085" width="334" height="404" frameX="0" frameY="-3" frameWidth="340" frameHeight="407"/>
+	<SubTexture name="NewBFLeft0002" x="1045" y="2085" width="329" height="407" frameX="-8" frameY="0" frameWidth="340" frameHeight="407"/>
+	<SubTexture name="NewBFLeft0003" x="1045" y="2085" width="329" height="407" frameX="-8" frameY="0" frameWidth="340" frameHeight="407"/>
+	<SubTexture name="NewBFLeft0004" x="1379" y="2085" width="327" height="406" frameX="-13" frameY="-1" frameWidth="340" frameHeight="407"/>
+	<SubTexture name="NewBFLeft0005" x="1379" y="2085" width="327" height="406" frameX="-13" frameY="-1" frameWidth="340" frameHeight="407"/>
+	<SubTexture name="NewBFLeft0006" x="1379" y="2085" width="327" height="406" frameX="-13" frameY="-1" frameWidth="340" frameHeight="407"/>
+	<SubTexture name="NewBFLeft0007" x="1379" y="2085" width="327" height="406" frameX="-13" frameY="-1" frameWidth="340" frameHeight="407"/>
+	<SubTexture name="NewBFLeft0008" x="1379" y="2085" width="327" height="406" frameX="-13" frameY="-1" frameWidth="340" frameHeight="407"/>
+	<SubTexture name="NewBFLeft0009" x="1379" y="2085" width="327" height="406" frameX="-13" frameY="-1" frameWidth="340" frameHeight="407"/>
+	<SubTexture name="NewBFLeft0010" x="1379" y="2085" width="327" height="406" frameX="-13" frameY="-1" frameWidth="340" frameHeight="407"/>
+	<SubTexture name="NewBFLeft0011" x="1379" y="2085" width="327" height="406" frameX="-13" frameY="-1" frameWidth="340" frameHeight="407"/>
+	<SubTexture name="NewBFLeft0012" x="1379" y="2085" width="327" height="406" frameX="-13" frameY="-1" frameWidth="340" frameHeight="407"/>
+	<SubTexture name="NewBFLeft0013" x="1379" y="2085" width="327" height="406" frameX="-13" frameY="-1" frameWidth="340" frameHeight="407"/>
+	<SubTexture name="NewBFLeft0014" x="1379" y="2085" width="327" height="406" frameX="-13" frameY="-1" frameWidth="340" frameHeight="407"/>
+	<SubTexture name="NewBFMix0000" x="1711" y="2085" width="379" height="408" frameX="-242" frameY="-75" frameWidth="632" frameHeight="483"/>
+	<SubTexture name="NewBFMix0001" x="2095" y="2085" width="632" height="483"/>
+	<SubTexture name="NewBFMix0002" x="2095" y="2085" width="632" height="483"/>
+	<SubTexture name="NewBFMix0003" x="2095" y="2085" width="632" height="483"/>
+	<SubTexture name="NewBFMix0004" x="2095" y="2085" width="632" height="483"/>
+	<SubTexture name="NewBFMix0005" x="2095" y="2085" width="632" height="483"/>
+	<SubTexture name="NewBFMix0006" x="2095" y="2085" width="632" height="483"/>
+	<SubTexture name="NewBFMix0007" x="2095" y="2085" width="632" height="483"/>
+	<SubTexture name="NewBFMix0008" x="2095" y="2085" width="632" height="483"/>
+	<SubTexture name="NewBFMix0009" x="2095" y="2085" width="632" height="483"/>
+	<SubTexture name="NewBFMix0010" x="2095" y="2085" width="632" height="483"/>
+	<SubTexture name="NewBFMix0011" x="2095" y="2085" width="632" height="483"/>
+	<SubTexture name="NewBFMix0012" x="2095" y="2085" width="632" height="483"/>
+	<SubTexture name="NewBFMix0013" x="2095" y="2085" width="632" height="483"/>
+	<SubTexture name="NewBFMix0014" x="2095" y="2085" width="632" height="483"/>
+	<SubTexture name="NewBFNuts0000" x="2732" y="2085" width="338" height="404" frameX="0" frameY="-3" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0001" x="3075" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0002" x="3075" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0003" x="3410" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0004" x="3410" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0005" x="3075" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0006" x="3075" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0007" x="3410" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0008" x="3410" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0009" x="3075" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0010" x="3075" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0011" x="3410" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0012" x="3410" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0013" x="3075" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0014" x="3075" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0015" x="3410" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0016" x="3410" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0017" x="3075" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0018" x="3075" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0019" x="3410" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0020" x="3410" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0021" x="3075" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0022" x="3075" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0023" x="3410" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0024" x="3410" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0025" x="3075" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0026" x="3075" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0027" x="3410" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFNuts0028" x="3410" y="2085" width="330" height="407" frameX="-11" frameY="0" frameWidth="341" frameHeight="407"/>
+	<SubTexture name="NewBFPussyBoi0000" x="3745" y="2085" width="328" height="405" frameX="-1" frameY="0" frameWidth="330" frameHeight="405"/>
+	<SubTexture name="NewBFPussyBoi0001" x="4078" y="2085" width="329" height="404" frameX="-1" frameY="-1" frameWidth="330" frameHeight="405"/>
+	<SubTexture name="NewBFPussyBoi0002" x="4412" y="2085" width="328" height="403" frameX="0" frameY="-2" frameWidth="330" frameHeight="405"/>
+	<SubTexture name="NewBFPussyBoi0003" x="4745" y="2085" width="328" height="403" frameX="-1" frameY="-2" frameWidth="330" frameHeight="405"/>
+	<SubTexture name="NewBFRight0000" x="5078" y="2085" width="365" height="404" frameX="-5" frameY="-1" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0001" x="5078" y="2085" width="365" height="404" frameX="-5" frameY="-1" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0002" x="5448" y="2085" width="367" height="405" frameX="-3" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0003" x="5448" y="2085" width="367" height="405" frameX="-3" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0004" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0005" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0006" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0007" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0008" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0009" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0010" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0011" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0012" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0013" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0014" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0015" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0016" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0017" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0018" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0019" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0020" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0021" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0022" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0023" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0024" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0025" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0026" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0027" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0028" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0029" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0030" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0031" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0032" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0033" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0034" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0035" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0036" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0037" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0038" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0039" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0040" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0041" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0042" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0043" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0044" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0045" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0046" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0047" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0048" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0049" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0050" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0051" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0052" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0053" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0054" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0055" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0056" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0057" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0058" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0059" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0060" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFRight0061" x="5820" y="2085" width="362" height="405" frameX="0" frameY="0" frameWidth="370" frameHeight="405"/>
+	<SubTexture name="NewBFUp0000" x="1711" y="2085" width="379" height="408" frameX="-12" frameY="0" frameWidth="632" frameHeight="483"/>
+	<SubTexture name="NewBFUp0001" x="1711" y="2085" width="379" height="408" frameX="-12" frameY="0" frameWidth="632" frameHeight="483"/>
+	<SubTexture name="NewBFUp0002" x="6187" y="2085" width="398" height="405" frameX="-4" frameY="-3" frameWidth="407" frameHeight="408"/>
+	<SubTexture name="NewBFUp0003" x="6187" y="2085" width="398" height="405" frameX="-4" frameY="-3" frameWidth="407" frameHeight="408"/>
+	<SubTexture name="NewBFUp0004" x="6590" y="2085" width="407" height="401" frameX="0" frameY="-7" frameWidth="407" frameHeight="408"/>
+	<SubTexture name="NewBFUp0005" x="6590" y="2085" width="407" height="401" frameX="0" frameY="-7" frameWidth="407" frameHeight="408"/>
+	<SubTexture name="NewBFUp0006" x="6590" y="2085" width="407" height="401" frameX="0" frameY="-7" frameWidth="407" frameHeight="408"/>
+	<SubTexture name="NewBFUp0007" x="6590" y="2085" width="407" height="401" frameX="0" frameY="-7" frameWidth="407" frameHeight="408"/>
+	<SubTexture name="NewBFUp0008" x="6590" y="2085" width="407" height="401" frameX="0" frameY="-7" frameWidth="407" frameHeight="408"/>
+	<SubTexture name="NewBFUp0009" x="6590" y="2085" width="407" height="401" frameX="0" frameY="-7" frameWidth="407" frameHeight="408"/>
+	<SubTexture name="NewBFUp0010" x="6590" y="2085" width="407" height="401" frameX="0" frameY="-7" frameWidth="407" frameHeight="408"/>
+	<SubTexture name="NewBFUp0011" x="6590" y="2085" width="407" height="401" frameX="0" frameY="-7" frameWidth="407" frameHeight="408"/>
+	<SubTexture name="NewBFUp0012" x="6590" y="2085" width="407" height="401" frameX="0" frameY="-7" frameWidth="407" frameHeight="408"/>
+	<SubTexture name="NewBFUp0013" x="6590" y="2085" width="407" height="401" frameX="0" frameY="-7" frameWidth="407" frameHeight="408"/>
+	<SubTexture name="NewBFUp0014" x="6590" y="2085" width="407" height="401" frameX="0" frameY="-7" frameWidth="407" frameHeight="408"/>
+</TextureAtlas>

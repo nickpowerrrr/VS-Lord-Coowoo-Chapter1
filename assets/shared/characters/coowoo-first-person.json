@@ -1,0 +1,122 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-161,
+				-98
+			],
+			"anim": "singDOWN-alt",
+			"fps": 24,
+			"name": "PsychopathCooWooFirstPersonAltDown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				167,
+				-41
+			],
+			"anim": "singLEFT-alt",
+			"fps": 24,
+			"name": "PsychopathCooWooFirstPersonAltLeft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-325,
+				3
+			],
+			"anim": "singRIGHT-alt",
+			"fps": 24,
+			"name": "PsychopathCooWooFirstPersonAltRight",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-305,
+				-28
+			],
+			"anim": "singUP-alt",
+			"fps": 24,
+			"name": "PsychopathCooWooFirstPersonScream",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-300,
+				-30
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "coowoo idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-304,
+				-80
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "coowoo down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-74,
+				-39
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "coowoo left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-372,
+				61
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "coowoo right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-225,
+				100
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "coowoo up",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/CooWoo_FirstPerson",
+	"position": [
+		-60,
+		130
+	],
+	"healthicon": "coowoo-psychopath",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		240,
+		255
+	],
+	"camera_position": [
+		-70,
+		-260
+	],
+	"sing_duration": 4,
+	"scale": 2.4
+}

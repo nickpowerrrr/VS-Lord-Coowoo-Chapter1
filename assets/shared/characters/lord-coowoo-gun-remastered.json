@@ -1,0 +1,133 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				196,
+				-46
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				236,
+				22
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				203,
+				-145
+			],
+			"loop": false,
+			"fps": 17,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				10,
+				10
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right"
+		},
+		{
+			"offsets": [
+				176,
+				-116
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "shoot left",
+			"indices": [],
+			"name": "shootleft"
+		},
+		{
+			"offsets": [
+				306,
+				-75
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "shoot downwards",
+			"indices": [],
+			"name": "shootdown"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "shoot right",
+			"indices": [],
+			"name": "shootright"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "shoot up",
+			"indices": [],
+			"name": "shootup"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "reload",
+			"indices": [],
+			"name": "reload"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/lord coowoo gun",
+	"position": [
+		0,
+		0
+	],
+	"healthicon": "lord-new",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		0
+	],
+	"camera_position": [
+		-250,
+		-60
+	],
+	"sing_duration": 4,
+	"scale": 1.2
+}

@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-50,
+				108
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "psychopath coowoo idle",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-190,
+				32
+			],
+			"loop": false,
+			"fps": 20,
+			"anim": "singUP",
+			"indices": [],
+			"name": "psychopath coowoo up"
+		},
+		{
+			"offsets": [
+				57,
+				188
+			],
+			"loop": false,
+			"fps": 20,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "psychopath coowoo left"
+		},
+		{
+			"offsets": [
+				160,
+				241
+			],
+			"loop": false,
+			"fps": 20,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "psychopath coowoo right"
+		},
+		{
+			"offsets": [
+				157,
+				167
+			],
+			"loop": false,
+			"fps": 20,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "psychopath coowoo down"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/CooWoo_Gun_FIRE",
+	"position": [
+		-600,
+		-330
+	],
+	"healthicon": "coowooknife&gun",
+	"flip_x": false,
+	"healthbar_colors": [
+		138,
+		54,
+		26
+	],
+	"camera_position": [
+		-20,
+		-300
+	],
+	"sing_duration": 4,
+	"scale": 1.1
+}

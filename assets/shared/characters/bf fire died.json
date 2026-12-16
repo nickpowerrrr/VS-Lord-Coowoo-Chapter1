@@ -1,0 +1,56 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				57,
+				14
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "firstDeath",
+			"loop": false,
+			"name": "bf psycho dead start"
+		},
+		{
+			"offsets": [
+				-3,
+				9
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "deathLoop",
+			"loop": true,
+			"name": "bf psycho dead loop"
+		},
+		{
+			"offsets": [
+				-3,
+				9
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "deathConfirm",
+			"loop": false,
+			"name": "bf psycho dead end"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/bf fire died yes",
+	"position": [
+		0,
+		120
+	],
+	"healthicon": "bf",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"camera_position": [
+		30,
+		-40
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

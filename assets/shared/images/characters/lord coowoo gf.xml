@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="lord coowoo gf.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="GF Soulless Dancing Beat0000" x="0" y="0" width="849" height="471" frameX="-1" frameY="-4" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0001" x="849" y="0" width="849" height="471" frameX="-1" frameY="-4" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0002" x="1698" y="0" width="848" height="468" frameX="0" frameY="-7" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0003" x="2546" y="0" width="848" height="468" frameX="0" frameY="-7" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0004" x="3394" y="0" width="845" height="470" frameX="-4" frameY="-5" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0005" x="4239" y="0" width="845" height="470" frameX="-4" frameY="-5" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0006" x="5084" y="0" width="844" height="472" frameX="-6" frameY="-3" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0007" x="5928" y="0" width="844" height="475" frameX="-6" frameY="0" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0008" x="6772" y="0" width="844" height="475" frameX="-6" frameY="0" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0009" x="0" y="475" width="844" height="475" frameX="-6" frameY="0" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0010" x="844" y="475" width="842" height="475" frameX="-9" frameY="0" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0011" x="1686" y="475" width="842" height="475" frameX="-9" frameY="0" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0012" x="2528" y="475" width="842" height="475" frameX="-9" frameY="0" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0013" x="3370" y="475" width="841" height="474" frameX="-11" frameY="-1" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0014" x="4211" y="475" width="841" height="474" frameX="-11" frameY="-1" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0015" x="5052" y="475" width="839" height="473" frameX="-14" frameY="-2" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0016" x="5891" y="475" width="839" height="473" frameX="-14" frameY="-2" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0017" x="6730" y="475" width="838" height="467" frameX="-16" frameY="-8" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0018" x="0" y="950" width="838" height="467" frameX="-16" frameY="-8" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0019" x="838" y="950" width="838" height="474" frameX="-14" frameY="-1" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0020" x="1676" y="950" width="838" height="474" frameX="-14" frameY="-1" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0021" x="2514" y="950" width="838" height="475" frameX="-12" frameY="0" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0022" x="3352" y="950" width="844" height="475" frameX="-6" frameY="0" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0023" x="4196" y="950" width="844" height="475" frameX="-6" frameY="0" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0024" x="5040" y="950" width="844" height="475" frameX="-6" frameY="0" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0025" x="5884" y="950" width="844" height="473" frameX="-4" frameY="-2" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0026" x="6728" y="950" width="844" height="473" frameX="-4" frameY="-2" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0027" x="0" y="1425" width="844" height="473" frameX="-4" frameY="-2" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0028" x="844" y="1425" width="846" height="468" frameX="-2" frameY="-7" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless Dancing Beat0029" x="1690" y="1425" width="846" height="468" frameX="-2" frameY="-7" frameWidth="854" frameHeight="475"/>
+	<SubTexture name="GF Soulless sad0000" x="2536" y="1425" width="849" height="471" frameX="-1" frameY="0" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0001" x="2536" y="1425" width="849" height="471" frameX="-1" frameY="0" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0002" x="3385" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0003" x="3385" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0004" x="4233" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0005" x="4233" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0006" x="5081" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0007" x="5081" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0008" x="5929" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0009" x="5929" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0010" x="3385" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0011" x="3385" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0012" x="4233" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0013" x="4233" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0014" x="5081" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0015" x="5081" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0016" x="5929" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0017" x="5929" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0018" x="3385" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0019" x="3385" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0020" x="4233" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0021" x="4233" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0022" x="5081" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0023" x="5081" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0024" x="5929" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0025" x="5929" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0026" x="3385" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0027" x="3385" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0028" x="4233" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+	<SubTexture name="GF Soulless sad0029" x="4233" y="1425" width="848" height="468" frameX="0" frameY="-3" frameWidth="850" frameHeight="471"/>
+</TextureAtlas>

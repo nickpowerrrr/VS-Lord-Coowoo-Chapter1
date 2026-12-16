@@ -1,0 +1,89 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				431,
+				311
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				182,
+				319
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				180,
+				274
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right"
+		},
+		{
+			"offsets": [
+				470,
+				310
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				200,
+				268
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				450,
+				300
+			],
+			"anim": "shoot",
+			"fps": 24,
+			"name": "shoot",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/lord coowoo my world",
+	"position": [
+		-80,
+		-120
+	],
+	"healthicon": "lord-coowoo-gun-remastered",
+	"flip_x": false,
+	"healthbar_colors": [
+		138,
+		54,
+		26
+	],
+	"camera_position": [
+		-390,
+		-450
+	],
+	"sing_duration": 4,
+	"scale": 1.3
+}

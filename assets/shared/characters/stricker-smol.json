@@ -1,0 +1,111 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				664,
+				8
+			],
+			"anim": "attack",
+			"fps": 24,
+			"name": "attack",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				539,
+				43
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				538,
+				-2
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				664,
+				8
+			],
+			"anim": "shoot",
+			"fps": 24,
+			"name": "attack",
+			"indices": []
+		},
+		{
+			"offsets": [
+				466,
+				-48
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right"
+		},
+		{
+			"offsets": [
+				656,
+				2
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				599,
+				-2
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "stiker idle"
+		},
+		{
+			"offsets": [
+				550,
+				2
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "tehe",
+			"indices": [],
+			"name": "stricker hehe"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/stricker lcw",
+	"position": [
+		430,
+		-240
+	],
+	"healthicon": "stricker",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		180,
+		54
+	],
+	"camera_position": [
+		-550,
+		-42
+	],
+	"sing_duration": 8.49999999999999,
+	"scale": 1
+}

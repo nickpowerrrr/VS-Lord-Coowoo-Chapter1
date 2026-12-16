@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				67,
+				438
+			],
+			"loop": false,
+			"fps": 20,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "void_left"
+		},
+		{
+			"offsets": [
+				90,
+				438
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "void_idle"
+		},
+		{
+			"offsets": [
+				69,
+				430
+			],
+			"loop": false,
+			"fps": 20,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "void_down"
+		},
+		{
+			"offsets": [
+				60,
+				430
+			],
+			"loop": false,
+			"fps": 20,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "void_right"
+		},
+		{
+			"offsets": [
+				66,
+				435
+			],
+			"loop": false,
+			"fps": 20,
+			"anim": "singUP",
+			"indices": [],
+			"name": "void_up"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/voidv3",
+	"position": [
+		-500,
+		-20
+	],
+	"healthicon": "coowooknife&gun",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		0
+	],
+	"camera_position": [
+		140,
+		-260
+	],
+	"sing_duration": 4,
+	"scale": 0.8
+}

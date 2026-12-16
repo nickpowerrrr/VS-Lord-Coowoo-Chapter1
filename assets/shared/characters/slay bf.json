@@ -1,0 +1,275 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-3,
+				5
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				54,
+				16
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				122,
+				-4
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-16,
+				18
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-9,
+				8
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				33,
+				2
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "missleft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				85,
+				-1
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "missdown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-20,
+				16
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "missup",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-19,
+				3
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "missright",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				40,
+				-25
+			],
+			"anim": "idle-win",
+			"fps": 24,
+			"name": "winidle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "singUP-win",
+			"fps": 24,
+			"name": "winup",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				19,
+				-34
+			],
+			"anim": "singRIGHT-win",
+			"fps": 24,
+			"name": "winright",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				65,
+				89
+			],
+			"anim": "singDOWN-win",
+			"fps": 24,
+			"name": "windown",
+			"indices": []
+		},
+		{
+			"offsets": [
+				181,
+				-22
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT-win",
+			"indices": [],
+			"name": "winleft"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				40,
+				-25
+			],
+			"anim": "idle-losing",
+			"fps": 24,
+			"name": "losingidle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				103,
+				-23
+			],
+			"anim": "singLEFT-losing",
+			"fps": 24,
+			"name": "losingleft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				12,
+				-34
+			],
+			"anim": "singRIGHT-losing",
+			"fps": 24,
+			"name": "losingright",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-1
+			],
+			"anim": "singUP-losing",
+			"fps": 24,
+			"name": "losingup",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				65,
+				-29
+			],
+			"anim": "singDOWN-losing",
+			"fps": 24,
+			"name": "losingdown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				104,
+				-24
+			],
+			"anim": "dodge",
+			"fps": 24,
+			"name": "dodge",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				57,
+				14
+			],
+			"anim": "dies",
+			"fps": 24,
+			"name": "deathstart",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				57,
+				-10
+			],
+			"anim": "dead",
+			"fps": 24,
+			"name": "deathloop",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				57,
+				36
+			],
+			"anim": "dead-confirm",
+			"fps": 24,
+			"name": "deathend",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/OMG BF IS SLAYING",
+	"position": [
+		40,
+		40
+	],
+	"healthicon": "bf",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"camera_position": [
+		240,
+		-180
+	],
+	"sing_duration": 4,
+	"scale": 1.3
+}

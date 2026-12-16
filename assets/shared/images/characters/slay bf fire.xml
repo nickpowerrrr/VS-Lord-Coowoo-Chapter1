@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="slay bf fire.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="dodge0000" x="19" y="19" width="613" height="657"/>
+	<SubTexture name="dodge0001" x="700" y="19" width="613" height="657"/>
+	<SubTexture name="dodge0002" x="1381" y="19" width="613" height="657"/>
+	<SubTexture name="dodge0003" x="2062" y="19" width="613" height="657"/>
+	<SubTexture name="dodge0004" x="2743" y="19" width="613" height="657"/>
+	<SubTexture name="dodge0005" x="3424" y="19" width="613" height="657"/>
+	<SubTexture name="dodge0006" x="4105" y="19" width="613" height="657"/>
+	<SubTexture name="dodge0007" x="4786" y="19" width="613" height="657"/>
+	<SubTexture name="dodge0008" x="5467" y="19" width="613" height="657"/>
+	<SubTexture name="dodge0009" x="6148" y="19" width="613" height="657"/>
+	<SubTexture name="dodge0010" x="6829" y="19" width="613" height="657"/>
+	<SubTexture name="dodge0011" x="7510" y="19" width="613" height="657"/>
+	<SubTexture name="dodge0012" x="19" y="744" width="613" height="657"/>
+	<SubTexture name="dodge0013" x="700" y="744" width="613" height="657"/>
+	<SubTexture name="idle fire0000" x="1381" y="744" width="466" height="666"/>
+	<SubTexture name="idle fire0001" x="1381" y="744" width="466" height="666"/>
+	<SubTexture name="idle fire0002" x="1915" y="744" width="466" height="666"/>
+	<SubTexture name="idle fire0003" x="1915" y="744" width="466" height="666"/>
+	<SubTexture name="idle fire0004" x="2449" y="744" width="466" height="666"/>
+	<SubTexture name="idle fire0005" x="2449" y="744" width="466" height="666"/>
+	<SubTexture name="idle fire0006" x="2983" y="744" width="466" height="666"/>
+	<SubTexture name="idle fire0007" x="2983" y="744" width="466" height="666"/>
+	<SubTexture name="idle fire0008" x="3517" y="744" width="466" height="666"/>
+	<SubTexture name="idle fire0009" x="3517" y="744" width="466" height="666"/>
+	<SubTexture name="idle fire0010" x="4051" y="744" width="466" height="666"/>
+	<SubTexture name="idle fire0011" x="4051" y="744" width="466" height="666"/>
+	<SubTexture name="idle fire0012" x="4051" y="744" width="466" height="666"/>
+	<SubTexture name="idle fire0013" x="4051" y="744" width="466" height="666"/>
+	<SubTexture name="idle fire0014" x="4051" y="744" width="466" height="666"/>
+	<SubTexture name="idle fire0015" x="4051" y="744" width="466" height="666"/>
+	<SubTexture name="losingdown0000" x="4585" y="744" width="511" height="652"/>
+	<SubTexture name="losingdown0001" x="4585" y="744" width="511" height="652"/>
+	<SubTexture name="losingdown0002" x="5164" y="744" width="511" height="652"/>
+	<SubTexture name="losingdown0003" x="5164" y="744" width="511" height="652"/>
+	<SubTexture name="losingdown0004" x="5743" y="744" width="511" height="652"/>
+	<SubTexture name="losingdown0005" x="5743" y="744" width="511" height="652"/>
+	<SubTexture name="losingleft0000" x="6322" y="744" width="515" height="659"/>
+	<SubTexture name="losingleft0001" x="6322" y="744" width="515" height="659"/>
+	<SubTexture name="losingleft0002" x="6905" y="744" width="515" height="659"/>
+	<SubTexture name="losingleft0003" x="6905" y="744" width="515" height="659"/>
+	<SubTexture name="losingleft0004" x="7488" y="744" width="515" height="659"/>
+	<SubTexture name="losingleft0005" x="7488" y="744" width="515" height="659"/>
+	<SubTexture name="losingright0000" x="19" y="1478" width="602" height="648"/>
+	<SubTexture name="losingright0001" x="19" y="1478" width="602" height="648"/>
+	<SubTexture name="losingright0002" x="689" y="1478" width="602" height="648"/>
+	<SubTexture name="losingright0003" x="689" y="1478" width="602" height="648"/>
+	<SubTexture name="losingright0004" x="1359" y="1478" width="602" height="648"/>
+	<SubTexture name="losingright0005" x="1359" y="1478" width="602" height="648"/>
+	<SubTexture name="losingup0000" x="2029" y="1478" width="571" height="677"/>
+	<SubTexture name="losingup0001" x="2029" y="1478" width="571" height="677"/>
+	<SubTexture name="losingup0002" x="2668" y="1478" width="571" height="677"/>
+	<SubTexture name="losingup0003" x="2668" y="1478" width="571" height="677"/>
+	<SubTexture name="losingup0004" x="3307" y="1478" width="571" height="677"/>
+	<SubTexture name="losingup0005" x="3307" y="1478" width="571" height="677"/>
+	<SubTexture name="missdown0000" x="3946" y="1478" width="477" height="672"/>
+	<SubTexture name="missdown0001" x="3946" y="1478" width="477" height="672"/>
+	<SubTexture name="missdown0002" x="4491" y="1478" width="477" height="672"/>
+	<SubTexture name="missdown0003" x="4491" y="1478" width="477" height="672"/>
+	<SubTexture name="missdown0004" x="5036" y="1478" width="477" height="672"/>
+	<SubTexture name="missdown0005" x="5036" y="1478" width="477" height="672"/>
+	<SubTexture name="missdown0006" x="4491" y="1478" width="477" height="672"/>
+	<SubTexture name="missdown0007" x="4491" y="1478" width="477" height="672"/>
+	<SubTexture name="missdown0008" x="5036" y="1478" width="477" height="672"/>
+	<SubTexture name="missdown0009" x="5036" y="1478" width="477" height="672"/>
+	<SubTexture name="missdown0010" x="4491" y="1478" width="477" height="672"/>
+	<SubTexture name="missdown0011" x="4491" y="1478" width="477" height="672"/>
+	<SubTexture name="missdown0012" x="5036" y="1478" width="477" height="672"/>
+	<SubTexture name="missdown0013" x="5036" y="1478" width="477" height="672"/>
+	<SubTexture name="missdown0014" x="4491" y="1478" width="477" height="672"/>
+	<SubTexture name="missdown0015" x="4491" y="1478" width="477" height="672"/>
+	<SubTexture name="missleft0000" x="5581" y="1478" width="421" height="671"/>
+	<SubTexture name="missleft0001" x="5581" y="1478" width="421" height="671"/>
+	<SubTexture name="missleft0002" x="6070" y="1478" width="421" height="671"/>
+	<SubTexture name="missleft0003" x="6070" y="1478" width="421" height="671"/>
+	<SubTexture name="missleft0004" x="6559" y="1478" width="421" height="671"/>
+	<SubTexture name="missleft0005" x="6559" y="1478" width="421" height="671"/>
+	<SubTexture name="missleft0006" x="6070" y="1478" width="421" height="671"/>
+	<SubTexture name="missleft0007" x="6070" y="1478" width="421" height="671"/>
+	<SubTexture name="missleft0008" x="6559" y="1478" width="421" height="671"/>
+	<SubTexture name="missleft0009" x="6559" y="1478" width="421" height="671"/>
+	<SubTexture name="missleft0010" x="6070" y="1478" width="421" height="671"/>
+	<SubTexture name="missleft0011" x="6070" y="1478" width="421" height="671"/>
+	<SubTexture name="missleft0012" x="6559" y="1478" width="421" height="671"/>
+	<SubTexture name="missleft0013" x="6559" y="1478" width="421" height="671"/>
+	<SubTexture name="missleft0014" x="6070" y="1478" width="421" height="671"/>
+	<SubTexture name="missleft0015" x="6070" y="1478" width="421" height="671"/>
+	<SubTexture name="missright0000" x="7048" y="1478" width="512" height="677"/>
+	<SubTexture name="missright0001" x="7048" y="1478" width="512" height="677"/>
+	<SubTexture name="missright0002" x="7628" y="1478" width="512" height="677"/>
+	<SubTexture name="missright0003" x="7628" y="1478" width="512" height="677"/>
+	<SubTexture name="missright0004" x="19" y="2223" width="512" height="677"/>
+	<SubTexture name="missright0005" x="19" y="2223" width="512" height="677"/>
+	<SubTexture name="missright0006" x="7628" y="1478" width="512" height="677"/>
+	<SubTexture name="missright0007" x="7628" y="1478" width="512" height="677"/>
+	<SubTexture name="missright0008" x="19" y="2223" width="512" height="677"/>
+	<SubTexture name="missright0009" x="19" y="2223" width="512" height="677"/>
+	<SubTexture name="missright0010" x="7628" y="1478" width="512" height="677"/>
+	<SubTexture name="missright0011" x="7628" y="1478" width="512" height="677"/>
+	<SubTexture name="missright0012" x="19" y="2223" width="512" height="677"/>
+	<SubTexture name="missright0013" x="19" y="2223" width="512" height="677"/>
+	<SubTexture name="missright0014" x="7628" y="1478" width="512" height="677"/>
+	<SubTexture name="missright0015" x="7628" y="1478" width="512" height="677"/>
+	<SubTexture name="missup0000" x="599" y="2223" width="411" height="684"/>
+	<SubTexture name="missup0001" x="599" y="2223" width="411" height="684"/>
+	<SubTexture name="missup0002" x="1078" y="2223" width="411" height="684"/>
+	<SubTexture name="missup0003" x="1078" y="2223" width="411" height="684"/>
+	<SubTexture name="missup0004" x="1557" y="2223" width="411" height="684"/>
+	<SubTexture name="missup0005" x="1557" y="2223" width="411" height="684"/>
+	<SubTexture name="missup0006" x="1078" y="2223" width="411" height="684"/>
+	<SubTexture name="missup0007" x="1078" y="2223" width="411" height="684"/>
+	<SubTexture name="missup0008" x="1557" y="2223" width="411" height="684"/>
+	<SubTexture name="missup0009" x="1557" y="2223" width="411" height="684"/>
+	<SubTexture name="missup0010" x="1078" y="2223" width="411" height="684"/>
+	<SubTexture name="missup0011" x="1078" y="2223" width="411" height="684"/>
+	<SubTexture name="missup0012" x="1557" y="2223" width="411" height="684"/>
+	<SubTexture name="missup0013" x="1557" y="2223" width="411" height="684"/>
+	<SubTexture name="missup0014" x="1078" y="2223" width="411" height="684"/>
+	<SubTexture name="missup0015" x="1078" y="2223" width="411" height="684"/>
+</TextureAtlas>

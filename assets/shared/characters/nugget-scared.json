@@ -1,0 +1,232 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-14,
+				-8
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "NewBFNuts",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-14,
+				-11
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "NewBFDream",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-18,
+				-10
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "NewBFMix",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-18,
+				-1
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "NewBFDeez",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				79,
+				8
+			],
+			"anim": "hey",
+			"fps": 24,
+			"name": "NewBFHAVESEX",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-7,
+				0
+			],
+			"anim": "scared",
+			"fps": 24,
+			"name": "NewBFPussyBoi",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-7,
+				-1
+			],
+			"anim": "dodge",
+			"fps": 24,
+			"name": "NewBFDodge",
+			"indices": []
+		},
+		{
+			"offsets": [
+				139,
+				-197
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "dead",
+			"indices": [],
+			"name": "NewBFDeathLoop"
+		},
+		{
+			"offsets": [
+				139,
+				-46
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "dead-confirm",
+			"indices": [],
+			"name": "NewBFDeathEnd"
+		},
+		{
+			"offsets": [
+				142,
+				-1
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "dies",
+			"indices": [],
+			"name": "NewBFDeathStart"
+		},
+		{
+			"offsets": [
+				33,
+				-60
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"indices": [],
+			"name": "NewBFAltDown"
+		},
+		{
+			"offsets": [
+				118,
+				15
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT-alt",
+			"indices": [],
+			"name": "NewBFAltLeft"
+		},
+		{
+			"offsets": [
+				-15,
+				22
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT-alt",
+			"indices": [],
+			"name": "NewBFAltRight"
+		},
+		{
+			"offsets": [
+				16,
+				95
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP-alt",
+			"indices": [],
+			"name": "NewBFAltUp"
+		},
+		{
+			"offsets": [
+				-5,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				-15,
+				1
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				6,
+				-20
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				-8,
+				23
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				-18,
+				-9
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/nugget_scared",
+	"position": [
+		100,
+		60
+	],
+	"healthicon": "bf-new",
+	"flip_x": false,
+	"healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"camera_position": [
+		430,
+		-310
+	],
+	"sing_duration": 4,
+	"scale": 2.3
+}

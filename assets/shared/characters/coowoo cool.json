@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-2
+			],
+			"anim": "idle",
+			"fps": 20,
+			"name": "coowoo idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-91,
+				-7
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "coowoo right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-26,
+				-7
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "coowoo up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-10,
+				-4
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "coowoo left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				-4
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "coowoo down",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/coowoo",
+	"position": [
+		-670,
+		-130
+	],
+	"healthicon": "coowoo",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		255
+	],
+	"camera_position": [
+		50,
+		-160
+	],
+	"sing_duration": 4,
+	"scale": 0.9
+}

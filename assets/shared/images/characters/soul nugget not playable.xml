@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="soul nugget not playable.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="soul nug0000" x="19" y="19" width="614" height="1201"/>
+	<SubTexture name="soul nug0001" x="701" y="19" width="614" height="1201"/>
+	<SubTexture name="soul nug0002" x="1383" y="19" width="614" height="1201"/>
+	<SubTexture name="soul nug0003" x="2065" y="19" width="614" height="1201"/>
+	<SubTexture name="soul nug0004" x="2747" y="19" width="614" height="1201"/>
+	<SubTexture name="soul nug0005" x="3429" y="19" width="614" height="1201"/>
+	<SubTexture name="soul nug0006" x="19" y="1288" width="614" height="1201"/>
+	<SubTexture name="soul nug0007" x="701" y="1288" width="614" height="1201"/>
+	<SubTexture name="soul nug0008" x="1383" y="1288" width="614" height="1201"/>
+	<SubTexture name="soul nug0009" x="19" y="1288" width="614" height="1201"/>
+	<SubTexture name="soul nug0010" x="701" y="1288" width="614" height="1201"/>
+	<SubTexture name="soul nug0011" x="1383" y="1288" width="614" height="1201"/>
+	<SubTexture name="soul nug0012" x="19" y="1288" width="614" height="1201"/>
+	<SubTexture name="soul nug0013" x="701" y="1288" width="614" height="1201"/>
+	<SubTexture name="soul nug0014" x="1383" y="1288" width="614" height="1201"/>
+	<SubTexture name="soul nug0015" x="19" y="1288" width="614" height="1201"/>
+	<SubTexture name="soul nug0016" x="701" y="1288" width="614" height="1201"/>
+	<SubTexture name="soul nug0017" x="1383" y="1288" width="614" height="1201"/>
+	<SubTexture name="soul nug0018" x="19" y="1288" width="614" height="1201"/>
+	<SubTexture name="soul nug0019" x="701" y="1288" width="614" height="1201"/>
+	<SubTexture name="soul nug0020" x="2065" y="1288" width="614" height="1201"/>
+</TextureAtlas>

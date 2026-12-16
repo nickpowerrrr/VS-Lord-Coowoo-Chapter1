@@ -1,0 +1,45 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				21
+			],
+			"anim": "danceRight",
+			"fps": 20,
+			"name": "idle right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				2
+			],
+			"anim": "danceLeft",
+			"fps": 20,
+			"name": "idle left",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/gf-casino",
+	"position": [
+		110,
+		-300
+	],
+	"healthicon": "gf",
+	"flip_x": false,
+	"healthbar_colors": [
+		165,
+		0,
+		77
+	],
+	"camera_position": [
+		40,
+		100
+	],
+	"sing_duration": 4,
+	"scale": 0.6
+}

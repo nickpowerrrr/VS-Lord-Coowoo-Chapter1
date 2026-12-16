@@ -1,0 +1,71 @@
+{
+	"animations": [
+		{
+			"offsets": [380, 308],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [196, 151],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [220, 308],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right"
+		},
+		{
+			"offsets": [390, 290],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [200, 268],
+			"loop": false,
+			"fps": 20,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"loop": false,
+			"offsets": [199, 270],
+			"anim": "awaken",
+			"fps": 20,
+			"name": "awaken",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [199, 261],
+			"anim": "idle-alt",
+			"fps": 20,
+			"name": "alt-idle",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/lord coowoo",
+	"position": [320, -30],
+	"healthicon": "lord-new",
+	"flip_x": false,
+	"healthbar_colors": [12, 0, 188],
+	"camera_position": [-180, -380],
+	"sing_duration": 4,
+	"scale": 1.15,
+	"_editor_isPlayer": false
+}

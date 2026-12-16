@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-300,
+				-30
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "first person bitch idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-260,
+				-120
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "first person bitch down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-360,
+				0
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "first person bitch right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				-10
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "first person bitch left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-230,
+				60
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "first person bitch up",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Psychopath_CooWoo_FirstPerson",
+	"position": [
+		-70,
+		-550
+	],
+	"healthicon": "coowoo-psychopath",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		240,
+		255
+	],
+	"camera_position": [
+		130,
+		70
+	],
+	"sing_duration": 4,
+	"scale": 0.999999999999999
+}

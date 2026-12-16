@@ -1,0 +1,133 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-14,
+				0
+			],
+			"loop": false,
+			"fps": 20,
+			"anim": "idle",
+			"indices": [],
+			"name": "bf coowoo idle"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-22,
+				-1
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "bf coowoo nuts",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-13,
+				-43
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "bf coowoo boi",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-12,
+				12
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "bf coowoo deez",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-8,
+				-7
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "bf coowoo balls",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-21,
+				0
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "bf coowoo left"
+		},
+		{
+			"offsets": [
+				42,
+				9
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "singUP",
+			"indices": [],
+			"name": "bf coowoo up"
+		},
+		{
+			"offsets": [
+				-23,
+				0
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "bf coowoo down"
+		},
+		{
+			"offsets": [
+				-28,
+				2
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "bf coowoo right"
+		},
+		{
+			"offsets": [
+				-30,
+				0
+			],
+			"indices": [],
+			"fps": 20,
+			"anim": "dodge",
+			"loop": false,
+			"name": "bf coowoo dodge"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/bf coowoo remastered",
+	"position": [
+		-90,
+		350
+	],
+	"healthicon": "bf",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		76,
+		209
+	],
+	"camera_position": [
+		210,
+		-370
+	],
+	"sing_duration": 4,
+	"scale": 1.5
+}

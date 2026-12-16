@@ -1,0 +1,144 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-125,
+				-24
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "just smile up"
+		},
+		{
+			"offsets": [
+				-122,
+				-48
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "just smile right"
+		},
+		{
+			"offsets": [
+				-121,
+				-101
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "just smile down"
+		},
+		{
+			"offsets": [
+				24,
+				-42
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "just smile left"
+		},
+		{
+			"offsets": [
+				-120,
+				-63
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "just smile idle"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-119,
+				-12
+			],
+			"anim": "singRIGHT-alt",
+			"fps": 24,
+			"name": "just smile alt right",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-116,
+				-55
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"indices": [],
+			"name": "just smile alt down"
+		},
+		{
+			"offsets": [
+				-30,
+				10
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT-alt",
+			"indices": [],
+			"name": "just smile alt left"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				-27
+			],
+			"anim": "dead",
+			"fps": 24,
+			"name": "shot",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-255,
+				-606
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle-alt",
+			"indices": [],
+			"name": "dead idle"
+		},
+		{
+			"offsets": [
+				-130,
+				-2
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP-alt",
+			"indices": [],
+			"name": "laugh"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/just smile",
+	"position": [
+		-240,
+		-170
+	],
+	"healthicon": "smile-mad",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		129,
+		27
+	],
+	"camera_position": [
+		-50,
+		30
+	],
+	"sing_duration": 4,
+	"scale": 1.7
+}

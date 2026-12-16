@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="slay gf.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="dancing beat0000" x="19" y="19" width="599" height="730"/>
+	<SubTexture name="dancing beat0001" x="686" y="19" width="599" height="730"/>
+	<SubTexture name="dancing beat0002" x="1353" y="19" width="599" height="730"/>
+	<SubTexture name="dancing beat0003" x="2020" y="19" width="599" height="730"/>
+	<SubTexture name="dancing beat0004" x="2687" y="19" width="599" height="730"/>
+	<SubTexture name="dancing beat0005" x="2687" y="19" width="599" height="730"/>
+	<SubTexture name="dancing beat0006" x="3354" y="19" width="599" height="730"/>
+	<SubTexture name="dancing beat0007" x="3354" y="19" width="599" height="730"/>
+	<SubTexture name="dancing beat0008" x="19" y="817" width="599" height="730"/>
+	<SubTexture name="dancing beat0009" x="19" y="817" width="599" height="730"/>
+	<SubTexture name="dancing beat0010" x="686" y="817" width="599" height="730"/>
+	<SubTexture name="dancing beat0011" x="686" y="817" width="599" height="730"/>
+	<SubTexture name="dancing beat0012" x="686" y="817" width="599" height="730"/>
+	<SubTexture name="dancing beat0013" x="686" y="817" width="599" height="730"/>
+	<SubTexture name="dancing beat0014" x="686" y="817" width="599" height="730"/>
+	<SubTexture name="dancing beat0015" x="1353" y="817" width="599" height="730"/>
+	<SubTexture name="dancing beat0016" x="2020" y="817" width="599" height="730"/>
+	<SubTexture name="dancing beat0017" x="2687" y="817" width="599" height="730"/>
+	<SubTexture name="dancing beat0018" x="3354" y="817" width="599" height="730"/>
+	<SubTexture name="dancing beat0019" x="19" y="1615" width="599" height="730"/>
+	<SubTexture name="dancing beat0020" x="19" y="1615" width="599" height="730"/>
+	<SubTexture name="dancing beat0021" x="686" y="1615" width="599" height="730"/>
+	<SubTexture name="dancing beat0022" x="686" y="1615" width="599" height="730"/>
+	<SubTexture name="dancing beat0023" x="1353" y="1615" width="599" height="730"/>
+	<SubTexture name="dancing beat0024" x="1353" y="1615" width="599" height="730"/>
+	<SubTexture name="dancing beat0025" x="686" y="817" width="599" height="730"/>
+	<SubTexture name="dancing beat0026" x="686" y="817" width="599" height="730"/>
+	<SubTexture name="dancing beat0027" x="686" y="817" width="599" height="730"/>
+	<SubTexture name="dancing beat0028" x="686" y="817" width="599" height="730"/>
+	<SubTexture name="dancing beat0029" x="686" y="817" width="599" height="730"/>
+	<SubTexture name="sad0000" x="2020" y="1615" width="586" height="728"/>
+	<SubTexture name="sad0001" x="2020" y="1615" width="586" height="728"/>
+	<SubTexture name="sad0002" x="2674" y="1615" width="586" height="728"/>
+	<SubTexture name="sad0003" x="2674" y="1615" width="586" height="728"/>
+	<SubTexture name="sad0004" x="3328" y="1615" width="586" height="728"/>
+	<SubTexture name="sad0005" x="3328" y="1615" width="586" height="728"/>
+	<SubTexture name="sad0006" x="19" y="2413" width="586" height="728"/>
+	<SubTexture name="sad0007" x="19" y="2413" width="586" height="728"/>
+	<SubTexture name="sad0008" x="673" y="2413" width="586" height="728"/>
+	<SubTexture name="sad0009" x="673" y="2413" width="586" height="728"/>
+	<SubTexture name="sad0010" x="3328" y="1615" width="586" height="728"/>
+	<SubTexture name="sad0011" x="3328" y="1615" width="586" height="728"/>
+	<SubTexture name="sad0012" x="19" y="2413" width="586" height="728"/>
+	<SubTexture name="sad0013" x="19" y="2413" width="586" height="728"/>
+	<SubTexture name="sad0014" x="673" y="2413" width="586" height="728"/>
+	<SubTexture name="sad0015" x="673" y="2413" width="586" height="728"/>
+	<SubTexture name="sad0016" x="3328" y="1615" width="586" height="728"/>
+	<SubTexture name="sad0017" x="3328" y="1615" width="586" height="728"/>
+	<SubTexture name="sad0018" x="19" y="2413" width="586" height="728"/>
+	<SubTexture name="sad0019" x="19" y="2413" width="586" height="728"/>
+	<SubTexture name="sad0020" x="673" y="2413" width="586" height="728"/>
+	<SubTexture name="sad0021" x="673" y="2413" width="586" height="728"/>
+	<SubTexture name="sad0022" x="3328" y="1615" width="586" height="728"/>
+	<SubTexture name="sad0023" x="3328" y="1615" width="586" height="728"/>
+</TextureAtlas>
