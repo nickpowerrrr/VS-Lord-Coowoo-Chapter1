@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="menu_Gallery.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="gallery basic0000" x="2" y="2" width="431" height="134"/>
+	<SubTexture name="gallery white0000" x="2" y="138" width="431" height="134"/>
+</TextureAtlas>

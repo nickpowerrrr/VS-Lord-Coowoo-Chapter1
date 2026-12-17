@@ -1,16 +1,10 @@
 {
 	"storyName": "Week A",
-	"difficulties": "basic, elite, fracture",
+	"difficulties": "basic",
 	"hideFreeplay": false,
 	"weekBackground": "stage",
 	"weekBefore": "tutorial",
 	"startUnlocked": true,
-	"weekCharacters": [
-		"bf",
-		"bf",
-		"gf"
-	],
-	"hideStoryMode": false,
 	"songs": [
 		[
 			"Jackpot",
@@ -40,6 +34,12 @@
 			]
 		]
 	],
-	"weekName": "Week A",
-	"hiddenUntilUnlocked": false
+	"weekCharacters": [
+		"bf",
+		"bf",
+		"gf"
+	],
+	"hideStoryMode": false,
+	"hiddenUntilUnlocked": false,
+	"weekName": "Week A"
 }

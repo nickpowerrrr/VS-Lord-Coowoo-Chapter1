@@ -1,10 +1,15 @@
 {
 	"storyName": "week2a",
-	"difficulties": "basic,elite,fracture",
+	"difficulties": "basic",
 	"hideFreeplay": false,
 	"weekBackground": "stage",
 	"weekBefore": "tutorial",
 	"startUnlocked": true,
+	"weekCharacters": [
+		"bf",
+		"bf",
+		"gf"
+	],
 	"hideStoryMode": false,
 	"songs": [
 		[
@@ -26,11 +31,6 @@
 			]
 		]
 	],
-	"weekCharacters": [
-		"bf",
-		"bf",
-		"gf"
-	],
-	"hiddenUntilUnlocked": false,
-	"weekName": "Custom Week"
+	"weekName": "Custom Week",
+	"hiddenUntilUnlocked": false
 }
