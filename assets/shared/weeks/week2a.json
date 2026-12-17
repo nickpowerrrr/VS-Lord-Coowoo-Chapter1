@@ -1,0 +1,36 @@
+{
+	"storyName": "week2a",
+	"difficulties": "basic,elite,fracture",
+	"hideFreeplay": false,
+	"weekBackground": "stage",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"sun-burn",
+			"lovesick",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"beach-blast",
+			"lovesick",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"weekCharacters": [
+		"bf",
+		"bf",
+		"gf"
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": "Custom Week"
+}
