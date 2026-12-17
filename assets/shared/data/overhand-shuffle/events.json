@@ -1,0 +1,23 @@
+{
+	"events": [
+		[
+			14765.625,
+			[
+				["Trigger Credits", "3", ""]
+			]
+		],
+		[
+			61875,
+			[
+				["smooth criminal", "0.6", "0.7"]
+			]
+		],
+		[
+			76875,
+			[
+				["smooth criminal", "0.5", "1"]
+			]
+		]
+	],
+	"format": "psych_v1"
+}
