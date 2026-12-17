@@ -21,6 +21,28 @@
 			"fps": 20,
 			"name": "idle left",
 			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				129,
+				35
+			],
+			"anim": "cheer",
+			"fps": 24,
+			"name": "gf cheer",
+			"indices": []
+		},
+		{
+			"offsets": [
+				51,
+				-1
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "sad",
+			"loop": false,
+			"name": "gf sad"
 		}
 	],
 	"no_antialiasing": false,
