@@ -1,0 +1,45 @@
+{
+	"storyName": "Week A",
+	"difficulties": "basic, elite, fracture",
+	"hideFreeplay": false,
+	"weekBackground": "stage",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"bf",
+		"bf",
+		"gf"
+	],
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"Jackpot",
+			"lord-new",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"Overhand-Shuffle",
+			"lord-new",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"My-World",
+			"lord-new",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"weekName": "Week A",
+	"hiddenUntilUnlocked": false
+}
