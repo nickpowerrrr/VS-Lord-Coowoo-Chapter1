@@ -27,12 +27,15 @@ class MainMenuState extends MusicBeatState
 	var optionShit:Array<String> = [
 		'story_mode',
 		'freeplay',
-		#if MODS_ALLOWED 'mods', #end
-		'credits'
+		'mods', // dlc
+		'credits',
+		'options',
+		'gallery'
 	];
 
-	var leftOption:String = #if ACHIEVEMENTS_ALLOWED 'achievements' #else null #end;
-	var rightOption:String = 'options';
+	// var leftOption:String = #if ACHIEVEMENTS_ALLOWED 'achievements' #else null #end;
+	var leftOption:String = null;
+	var rightOption:String = null;
 
 	var magenta:FlxSprite;
 	var camFollow:FlxObject;
@@ -55,16 +58,19 @@ class MainMenuState extends MusicBeatState
 		persistentUpdate = persistentDraw = true;
 
 		var yScroll:Float = 0.25;
-		var bg:FlxSprite = new FlxSprite(-80).loadGraphic(Paths.image('menuBG'));
+		var bg:FlxSprite = new FlxSprite(-80);
+		bg.frames = Paths.getSparrowAtlas('mainmenu/menu_background');
+		bg.animation.addByPrefix('idle', 'BG', 24, true);
+        bg.animation.play('idle');
+        bg.setGraphicSize(Std.int(bg.width * bg.scale.x));
 		bg.antialiasing = ClientPrefs.data.antialiasing;
 		bg.scrollFactor.set(0, yScroll);
-		bg.setGraphicSize(Std.int(bg.width * 1.175));
 		bg.updateHitbox();
 		bg.screenCenter();
 		add(bg);
 
 		camFollow = new FlxObject(0, 0, 1, 1);
-		add(camFollow);
+		//add(camFollow);
 
 		magenta = new FlxSprite(-80).loadGraphic(Paths.image('menuDesat'));
 		magenta.antialiasing = ClientPrefs.data.antialiasing;
@@ -78,13 +84,39 @@ class MainMenuState extends MusicBeatState
 
 		menuItems = new FlxTypedGroup<FlxSprite>();
 		add(menuItems);
+		
 
 		for (num => option in optionShit)
 		{
-			var item:FlxSprite = createMenuItem(option, 0, (num * 140) + 90);
-			item.y += (4 - optionShit.length) * 70; // Offsets for when you have anything other than 4 items
-			item.screenCenter(X);
+			var item:FlxSprite = createMenuItem(option, 0, 0);
+			// item.y += (4 - optionShit.length) * 70; // Offsets for when you have anything other than 4 items
+			switch (num)
+			{
+				case 0: // story_mode
+					item.x = FlxG.width - item.width;
+					item.y = 0;
+				case 1: // freeplay
+					item.x = (FlxG.width - item.width) - 359;
+					item.y = 203;
+				case 2:
+					item.x = FlxG.width - item.width;
+					item.y = 2 + item.height;
+				case 3:
+					item.x = FlxG.width - item.width;
+					item.y = 379;
+					
+				case 4:
+					item.x = FlxG.width - item.width;
+					item.y = 583;
+				case 5: 
+					item.x = FlxG.width - item.width - 359;
+					item.y = 583;
+					
+				//0: storymode, 1: freeplay  2: mods (dlc), 3: Credits, 4: Options 5: Gallery
+			}
+			// item.screenCenter(X);
 		}
+		
 
 		if (leftOption != null)
 			leftItem = createMenuItem(leftOption, 60, 490);
@@ -93,6 +125,7 @@ class MainMenuState extends MusicBeatState
 			rightItem = createMenuItem(rightOption, FlxG.width - 60, 490);
 			rightItem.x -= rightItem.width;
 		}
+		
 
 		var psychVer:FlxText = new FlxText(12, FlxG.height - 44, 0, "Psych Engine v" + psychEngineVersion, 12);
 		psychVer.scrollFactor.set();
@@ -123,21 +156,26 @@ class MainMenuState extends MusicBeatState
 		}
 		#end
 
-		FlxG.camera.follow(camFollow, null, 0.15);
+		// caemra follow
+
+		//FlxG.camera.follow(camFollow, null, 0.15);
 	}
 
 	function createMenuItem(name:String, x:Float, y:Float):FlxSprite
 	{
+
+		
 		var menuItem:FlxSprite = new FlxSprite(x, y);
 		menuItem.frames = Paths.getSparrowAtlas('mainmenu/menu_$name');
-		menuItem.animation.addByPrefix('idle', '$name idle', 24, true);
-		menuItem.animation.addByPrefix('selected', '$name selected', 24, true);
+		menuItem.animation.addByPrefix('idle', '$name basic', 24, true);
+		menuItem.animation.addByPrefix('selected', '$name white', 24, true);
 		menuItem.animation.play('idle');
 		menuItem.updateHitbox();
 		
 		menuItem.antialiasing = ClientPrefs.data.antialiasing;
 		menuItem.scrollFactor.set();
 		menuItems.add(menuItem);
+		
 		return menuItem;
 	}
 
