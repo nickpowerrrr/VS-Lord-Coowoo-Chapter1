@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="ghost nugget.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="menu ghost nugget0000" x="2" y="2" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0001" x="560" y="2" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0002" x="1118" y="2" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0003" x="1676" y="2" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0004" x="2234" y="2" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0005" x="2792" y="2" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0006" x="3350" y="2" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0007" x="2" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0008" x="560" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0009" x="1118" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0010" x="1676" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0011" x="560" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0012" x="1118" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0013" x="1676" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0014" x="560" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0015" x="1118" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0016" x="1676" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0017" x="560" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0018" x="1118" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0019" x="1676" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0020" x="560" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0021" x="1118" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0022" x="1676" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0023" x="560" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0024" x="1118" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0025" x="1676" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0026" x="560" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0027" x="1118" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0028" x="1676" y="923" width="556" height="919"/>
+	<SubTexture name="menu ghost nugget0029" x="2234" y="923" width="556" height="919"/>
+</TextureAtlas>

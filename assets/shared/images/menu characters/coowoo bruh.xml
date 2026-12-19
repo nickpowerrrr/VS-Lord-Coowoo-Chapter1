@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="coowoo bruh.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="coowoo bruh main menu0000" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0001" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0002" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0003" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0004" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0005" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0006" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0007" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0008" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0009" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0010" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0011" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0012" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0013" x="569" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0014" x="569" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0015" x="1136" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0016" x="1136" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0017" x="2" y="879" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0018" x="2" y="879" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0019" x="569" y="879" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0020" x="569" y="879" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0021" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0022" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0023" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0024" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0025" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0026" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0027" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0028" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0029" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0030" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0031" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0032" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0033" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0034" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0035" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0036" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0037" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0038" x="2" y="2" width="565" height="875"/>
+	<SubTexture name="coowoo bruh main menu0039" x="2" y="2" width="565" height="875"/>
+</TextureAtlas>

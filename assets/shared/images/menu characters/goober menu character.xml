@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="goober menu character.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="menu lord coowoo goober0000" x="2" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0001" x="615" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0002" x="1228" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0003" x="2" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0004" x="615" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0005" x="1228" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0006" x="2" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0007" x="615" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0008" x="1228" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0009" x="2" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0010" x="615" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0011" x="1228" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0012" x="2" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0013" x="615" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0014" x="1228" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0015" x="2" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0016" x="615" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0017" x="1228" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0018" x="2" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0019" x="615" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0020" x="1228" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0021" x="2" y="975" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0022" x="615" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0023" x="1228" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0024" x="2" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0025" x="615" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0026" x="1228" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0027" x="2" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0028" x="615" y="2" width="611" height="971"/>
+	<SubTexture name="menu lord coowoo goober0029" x="1228" y="2" width="611" height="971"/>
+</TextureAtlas>
