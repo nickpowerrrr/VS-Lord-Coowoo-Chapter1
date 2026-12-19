@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="og coowoo2">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="og coowoo20000" x="2" y="2" width="637" height="663"/>
+	<SubTexture name="og coowoo20001" x="2" y="2" width="637" height="663"/>
+	<SubTexture name="og coowoo20002" x="641" y="2" width="637" height="663"/>
+	<SubTexture name="og coowoo20003" x="1280" y="2" width="637" height="663"/>
+	<SubTexture name="og coowoo20004" x="1280" y="2" width="637" height="663"/>
+	<SubTexture name="og coowoo20005" x="2" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20006" x="2" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20007" x="641" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20008" x="641" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20009" x="641" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20010" x="641" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20011" x="641" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20012" x="641" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20013" x="641" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20014" x="641" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20015" x="641" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20016" x="641" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20017" x="641" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20018" x="641" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20019" x="641" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20020" x="641" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20021" x="641" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20022" x="641" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20023" x="641" y="667" width="637" height="663"/>
+	<SubTexture name="og coowoo20024" x="1280" y="667" width="637" height="663"/>
+</TextureAtlas>

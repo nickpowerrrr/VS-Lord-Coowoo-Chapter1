@@ -1,5 +1,6 @@
 package states;
 
+import haxe.io.Path;
 import flixel.FlxObject;
 import flixel.effects.FlxFlicker;
 import lime.app.Application;
@@ -39,6 +40,8 @@ class MainMenuState extends MusicBeatState
 
 	var magenta:FlxSprite;
 	var camFollow:FlxObject;
+	var menuCharacter :FlxSprite;
+	var menuLines:FlxSprite;
 
 	static var showOutdatedWarning:Bool = true;
 	override function create()
@@ -60,6 +63,7 @@ class MainMenuState extends MusicBeatState
 		var yScroll:Float = 0.25;
 		var bg:FlxSprite = new FlxSprite(-80);
 		bg.frames = Paths.getSparrowAtlas('mainmenu/menu_background');
+		bg.antialiasing = ClientPrefs.data.antialiasing;
 		bg.animation.addByPrefix('idle', 'BG', 24, true);
         bg.animation.play('idle');
         bg.setGraphicSize(Std.int(bg.width * bg.scale.x));
@@ -82,8 +86,63 @@ class MainMenuState extends MusicBeatState
 		magenta.color = 0xFFfd719b;
 		add(magenta);
 
+		// menu character MADE BY COOKIE
+
+		#if sys
+
+		// select random menu character using FileSystem
+		var menuCharacters = FileSystem.readDirectory(Paths.getFolderPath('images/menucharacters'));
+		var filteredMenuCharacters:Array<haxe.io.Path> = [];
+
+
+		// filter all files first
+		for (num => item in menuCharacters) {
+			var selectedMenuCharacter :String = menuCharacters[num];
+			
+			var haxePath = new haxe.io.Path(Paths.getFolderPath('images/$selectedMenuCharacter'));
+			if (haxePath.ext == "png") { // dont grab xml files
+				filteredMenuCharacters.push(haxePath);
+				
+				
+			} 
+		
+		}
+		
+		
+		var rndmcharstring :String = FlxG.random.getObject(filteredMenuCharacters).file;
+		trace(rndmcharstring);
+		var randomMenuCharacter :FlxSprite = new FlxSprite(-80);
+		randomMenuCharacter.frames = Paths.getSparrowAtlas('menucharacters/$rndmcharstring');
+		randomMenuCharacter.animation.addByPrefix('idle',rndmcharstring,24,true);
+		randomMenuCharacter.animation.play('idle');
+		randomMenuCharacter.screenCenter();
+		randomMenuCharacter.updateHitbox();
+
+		randomMenuCharacter.x = 20;
+		randomMenuCharacter.y = -50;
+		add(randomMenuCharacter);
+		
+		// menu lines so characters have depth
+
+		menuLines = new FlxSprite(-80).loadGraphic(Paths.image('mainmenu/menu-lines'));
+		menuLines.antialiasing = ClientPrefs.data.antialiasing;
+		menuLines.scrollFactor.set(0, yScroll);
+		menuLines.updateHitbox();
+		menuLines.screenCenter();
+		add(menuLines);
+		
+		#end
+
+
 		menuItems = new FlxTypedGroup<FlxSprite>();
 		add(menuItems);
+
+		
+		
+
+
+
+
 		
 
 		for (num => option in optionShit)

@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="smilebot.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="smilebot0000" x="2" y="2" width="654" height="707"/>
+	<SubTexture name="smilebot0001" x="2" y="2" width="654" height="707"/>
+	<SubTexture name="smilebot0002" x="658" y="2" width="654" height="707"/>
+	<SubTexture name="smilebot0003" x="658" y="2" width="654" height="707"/>
+	<SubTexture name="smilebot0004" x="1314" y="2" width="654" height="707"/>
+	<SubTexture name="smilebot0005" x="1314" y="2" width="654" height="707"/>
+	<SubTexture name="smilebot0006" x="1970" y="2" width="654" height="707"/>
+	<SubTexture name="smilebot0007" x="1970" y="2" width="654" height="707"/>
+	<SubTexture name="smilebot0008" x="2626" y="2" width="654" height="707"/>
+	<SubTexture name="smilebot0009" x="2626" y="2" width="654" height="707"/>
+	<SubTexture name="smilebot0010" x="3282" y="2" width="654" height="707"/>
+	<SubTexture name="smilebot0011" x="3282" y="2" width="654" height="707"/>
+	<SubTexture name="smilebot0012" x="2" y="711" width="654" height="707"/>
+	<SubTexture name="smilebot0013" x="2" y="711" width="654" height="707"/>
+	<SubTexture name="smilebot0014" x="658" y="711" width="654" height="707"/>
+	<SubTexture name="smilebot0015" x="658" y="711" width="654" height="707"/>
+	<SubTexture name="smilebot0016" x="1314" y="711" width="654" height="707"/>
+	<SubTexture name="smilebot0017" x="1314" y="711" width="654" height="707"/>
+	<SubTexture name="smilebot0018" x="1970" y="711" width="654" height="707"/>
+	<SubTexture name="smilebot0019" x="1970" y="711" width="654" height="707"/>
+	<SubTexture name="smilebot0020" x="2626" y="711" width="654" height="707"/>
+	<SubTexture name="smilebot0021" x="2626" y="711" width="654" height="707"/>
+	<SubTexture name="smilebot0022" x="3282" y="711" width="654" height="707"/>
+	<SubTexture name="smilebot0023" x="3282" y="711" width="654" height="707"/>
+	<SubTexture name="smilebot0024" x="2" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0025" x="2" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0026" x="658" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0027" x="658" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0028" x="1314" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0029" x="1314" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0030" x="2" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0031" x="2" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0032" x="658" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0033" x="658" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0034" x="1314" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0035" x="1314" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0036" x="2" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0037" x="2" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0038" x="1970" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0039" x="1970" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0040" x="2626" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0041" x="2626" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0042" x="3282" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0043" x="3282" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0044" x="1970" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0045" x="1970" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0046" x="2626" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0047" x="2626" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0048" x="3282" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0049" x="3282" y="1420" width="654" height="707"/>
+	<SubTexture name="smilebot0050" x="2" y="2129" width="654" height="707"/>
+	<SubTexture name="smilebot0051" x="2" y="2129" width="654" height="707"/>
+	<SubTexture name="smilebot0052" x="658" y="2129" width="654" height="707"/>
+	<SubTexture name="smilebot0053" x="658" y="2129" width="654" height="707"/>
+	<SubTexture name="smilebot0054" x="1314" y="2129" width="654" height="707"/>
+	<SubTexture name="smilebot0055" x="1314" y="2129" width="654" height="707"/>
+	<SubTexture name="smilebot0056" x="1970" y="2129" width="654" height="707"/>
+	<SubTexture name="smilebot0057" x="1970" y="2129" width="654" height="707"/>
+	<SubTexture name="smilebot0058" x="2626" y="2129" width="654" height="707"/>
+	<SubTexture name="smilebot0059" x="2626" y="2129" width="654" height="707"/>
+</TextureAtlas>
