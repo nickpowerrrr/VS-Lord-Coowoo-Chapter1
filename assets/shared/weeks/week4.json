@@ -1,0 +1,40 @@
+{
+	"storyName": "location: smile.inc factory. opponent: smile bot.",
+	"difficulties": "Basic",
+	"hideFreeplay": false,
+	"weekBackground": "slcw",
+	"freeplayColor": [
+		255,
+		255,
+		255
+	],
+	"weekBefore": "week3",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"songs": [
+		[
+			"factory-reset",
+			"smile",
+			[
+				255,
+				0,
+				0
+			]
+		],
+		[
+			"incineration",
+			"smile-mad",
+			[
+				255,
+				0,
+				0
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "Week D"
+}

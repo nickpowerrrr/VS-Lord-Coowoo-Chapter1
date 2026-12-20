@@ -1,0 +1,40 @@
+{
+	"storyName": "location: strickers dimension. opponent: stricker.",
+	"difficulties": "Basic",
+	"hideFreeplay": false,
+	"weekBackground": "slcw",
+	"freeplayColor": [
+		255,
+		255,
+		255
+	],
+	"weekBefore": "week2a",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"songs": [
+		[
+			"major-defect",
+			"stricker",
+			[
+				0,
+				255,
+				0
+			]
+		],
+				[
+			"lost-forever",
+			"stricker",
+			[
+				0,
+				255,
+				0
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "Week B2"
+}

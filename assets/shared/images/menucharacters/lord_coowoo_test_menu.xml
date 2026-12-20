@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="lord_coowoo_test_menu.png">
+	<!-- Created with Adobe Animate version 24.0.3.19 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="lord_coowoo_test_menu0000" x="0" y="0" width="1296" height="999"/>
+	<SubTexture name="lord_coowoo_test_menu0001" x="1296" y="0" width="1296" height="999"/>
+	<SubTexture name="lord_coowoo_test_menu0002" x="2592" y="0" width="1296" height="999"/>
+	<SubTexture name="lord_coowoo_test_menu0003" x="0" y="0" width="1296" height="999"/>
+	<SubTexture name="lord_coowoo_test_menu0004" x="1296" y="0" width="1296" height="999"/>
+	<SubTexture name="lord_coowoo_test_menu0005" x="2592" y="0" width="1296" height="999"/>
+	<SubTexture name="lord_coowoo_test_menu0006" x="0" y="0" width="1296" height="999"/>
+	<SubTexture name="lord_coowoo_test_menu0007" x="1296" y="0" width="1296" height="999"/>
+	<SubTexture name="lord_coowoo_test_menu0008" x="2592" y="0" width="1296" height="999"/>
+	<SubTexture name="lord_coowoo_test_menu0009" x="0" y="0" width="1296" height="999"/>
+	<SubTexture name="lord_coowoo_test_menu0010" x="1296" y="0" width="1296" height="999"/>
+	<SubTexture name="lord_coowoo_test_menu0011" x="2592" y="0" width="1296" height="999"/>
+	<SubTexture name="lord_coowoo_test_menu0012" x="0" y="0" width="1296" height="999"/>
+	<SubTexture name="lord_coowoo_test_menu0013" x="1296" y="0" width="1296" height="999"/>
+	<SubTexture name="lord_coowoo_test_menu0014" x="2592" y="0" width="1296" height="999"/>
+</TextureAtlas>

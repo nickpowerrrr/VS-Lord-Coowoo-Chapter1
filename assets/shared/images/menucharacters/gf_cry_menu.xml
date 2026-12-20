@@ -17,4 +17,13 @@
 	<SubTexture name="gf_cry_menu0012" x="1296" y="999" width="1296" height="999"/>
 	<SubTexture name="gf_cry_menu0013" x="1296" y="999" width="1296" height="999"/>
 	<SubTexture name="gf_cry_menu0014" x="1296" y="999" width="1296" height="999"/>
+	<SubTexture name="gf_cry_menu0015" x="1296" y="999" width="1296" height="999"/>
+	<SubTexture name="gf_cry_menu0016" x="1296" y="999" width="1296" height="999"/>
+	<SubTexture name="gf_cry_menu0017" x="1296" y="999" width="1296" height="999"/>
+	<SubTexture name="gf_cry_menu0018" x="1296" y="999" width="1296" height="999"/>
+	<SubTexture name="gf_cry_menu0019" x="1296" y="999" width="1296" height="999"/>
+	<SubTexture name="gf_cry_menu0020" x="1296" y="999" width="1296" height="999"/>
+	<SubTexture name="gf_cry_menu0021" x="1296" y="999" width="1296" height="999"/>
+	<SubTexture name="gf_cry_menu0022" x="1296" y="999" width="1296" height="999"/>
+	<SubTexture name="gf_cry_menu0023" x="1296" y="999" width="1296" height="999"/>
 </TextureAtlas>

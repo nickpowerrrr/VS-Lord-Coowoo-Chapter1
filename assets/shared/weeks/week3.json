@@ -1,0 +1,40 @@
+{
+	"storyName": "location: coowoo's house. opponent: coowoo?",
+	"difficulties": "Basic",
+	"hideFreeplay": false,
+	"weekBackground": "cw",
+	"freeplayColor": [
+		51,
+		173,
+		51
+	],
+	"weekBefore": "week2b",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"songs": [
+		[
+			"psychopast",
+			"coowooknife&gun",
+			[
+				255,
+				160,
+				255
+			]
+		],
+		[
+			"Encavmaphobia",
+			"emofire",
+			[
+				255,
+				80,
+				0
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "Week C"
+}

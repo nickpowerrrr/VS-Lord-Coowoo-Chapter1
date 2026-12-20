@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <TextureAtlas imagePath="menu_mods.png">
-	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- Created with Adobe Animate version 24.0.3.19 -->
 	<!-- http://www.adobe.com/products/animate.html -->
-	<SubTexture name="mods basic0000" x="2" y="2" width="373" height="201"/>
-	<SubTexture name="mods white0000" x="2" y="205" width="373" height="201"/>
+	<SubTexture name="mods basic0000" x="0" y="0" width="373" height="201"/>
+	<SubTexture name="mods white0000" x="0" y="201" width="373" height="201"/>
 </TextureAtlas>

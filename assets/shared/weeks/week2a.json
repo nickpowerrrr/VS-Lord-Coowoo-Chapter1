@@ -3,7 +3,7 @@
 	"difficulties": "basic",
 	"hideFreeplay": false,
 	"weekBackground": "stage",
-	"weekBefore": "tutorial",
+	"weekBefore": "week1",
 	"startUnlocked": true,
 	"weekCharacters": [
 		"bf",
@@ -31,6 +31,6 @@
 			]
 		]
 	],
-	"weekName": "Custom Week",
+	"weekName": "Week B1",
 	"hiddenUntilUnlocked": false
 }
