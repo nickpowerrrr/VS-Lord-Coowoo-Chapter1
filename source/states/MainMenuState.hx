@@ -119,7 +119,7 @@ class MainMenuState extends MusicBeatState
 		randomMenuCharacter.screenCenter();
 		randomMenuCharacter.updateHitbox();
 
-		randomMenuCharacter.x = -320;
+		randomMenuCharacter.x = -370;
 		randomMenuCharacter.y = -30;
 		add(randomMenuCharacter);
 		
