@@ -115,11 +115,12 @@ class MainMenuState extends MusicBeatState
 		randomMenuCharacter.frames = Paths.getSparrowAtlas('menucharacters/$rndmcharstring');
 		randomMenuCharacter.animation.addByPrefix('idle',rndmcharstring,24,true);
 		randomMenuCharacter.animation.play('idle');
+		randomMenuCharacter.antialiasing = ClientPrefs.data.antialiasing;
 		randomMenuCharacter.screenCenter();
 		randomMenuCharacter.updateHitbox();
 
-		randomMenuCharacter.x = 20;
-		randomMenuCharacter.y = -50;
+		randomMenuCharacter.x = -320;
+		randomMenuCharacter.y = -30;
 		add(randomMenuCharacter);
 		
 		// menu lines so characters have depth
